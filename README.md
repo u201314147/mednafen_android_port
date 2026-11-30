@@ -22,7 +22,7 @@ Adicional notes:
 
 I tested it on a Moto Edge 30 pro and runs fine in offline gameplay.
 When i use online, i turn on the disable sound option because it cause a lot of ping, when u disable it will works very well (with mobile data also)
-Another problem i got is when running any psx Game, the Game boots to memory card, u can skip this screen when someone else from pc version enters to the same online game with same host and gamekey, then u enter after the PC version and play offline, u can also go offline with /quit command and play the psx Game maybe for testing performance, anyways, this is intended for netplay Game of any psx Game for android not offline.
+Another problem i got is when running any psx Game, the Game boots to memory card, u can skip this screen when someone else from pc version enters to the same online game with same host and gamekey, then u enter from mobile after the PC version and sync savestste to play online, u can also go offline with /quit command and play the psx game for testing or performance, anyways, this is intended for netplay of any psx Game for android not offline.
 I hope in future releases got this problem solved, and better performance for more devices.
 
 Have a nice day/night
