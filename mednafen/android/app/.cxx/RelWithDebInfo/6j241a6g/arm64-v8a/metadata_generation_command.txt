@@ -1,0 +1,19 @@
+                        -HC:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\cpp
+-DCMAKE_SYSTEM_NAME=Android
+-DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+-DCMAKE_SYSTEM_VERSION=21
+-DANDROID_PLATFORM=android-21
+-DANDROID_ABI=arm64-v8a
+-DCMAKE_ANDROID_ARCH_ABI=arm64-v8a
+-DANDROID_NDK=C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370
+-DCMAKE_ANDROID_NDK=C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370
+-DCMAKE_TOOLCHAIN_FILE=C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\build\cmake\android.toolchain.cmake
+-DCMAKE_MAKE_PROGRAM=C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe
+-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\intermediates\cxx\RelWithDebInfo\6j241a6g\obj\arm64-v8a
+-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\intermediates\cxx\RelWithDebInfo\6j241a6g\obj\arm64-v8a
+-DCMAKE_BUILD_TYPE=RelWithDebInfo
+-BC:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\.cxx\RelWithDebInfo\6j241a6g\arm64-v8a
+-GNinja
+-DSDL2_SOURCE_DIR=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10
+                        Build command args: []
+                        Version: 2

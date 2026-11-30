@@ -1,0 +1,9 @@
+ninja: Entering directory `C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\.cxx\RelWithDebInfo\6j241a6g\arm64-v8a'
+[1/2] Building CXX object src/CMakeFiles/main.dir/main.cpp.o
+In file included from C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/src/main/cpp/src/main.cpp:1:
+In file included from C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/include/mednafen/mednafen.h:4:
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/include/mednafen/types.h:22:4: warning: "Compiling with position-independent code generation enabled is not recommended, for performance reasons." [-W#warnings]
+   22 |   #warning "Compiling with position-independent code generation enabled is not recommended, for performance reasons."
+      |    ^
+1 warning generated.
+[2/2] Linking CXX shared library C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\intermediates\cxx\RelWithDebInfo\6j241a6g\obj\arm64-v8a\libmain.so

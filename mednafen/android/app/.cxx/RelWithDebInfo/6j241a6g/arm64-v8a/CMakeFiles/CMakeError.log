@@ -1,0 +1,1156 @@
+Determining if the __GLIBC__ exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_8649e && [1/2] Building C object CMakeFiles/cmTC_8649e.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_8649e.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_8649e.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_8649e.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_8649e.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:8:19: error: use of undeclared identifier '__GLIBC__'
+    8 |   return ((int*)(&__GLIBC__))[argc];
+      |                   ^~~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stdlib.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef __GLIBC__
+  return ((int*)(&__GLIBC__))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Performing C SOURCE FILE Test CHECK_CPU_ARCHITECTURE_X86 failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_65922 && [1/2] Building C object CMakeFiles/cmTC_65922.dir/src.c.o
+FAILED: CMakeFiles/cmTC_65922.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCHECK_CPU_ARCHITECTURE_X86  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_65922.dir/src.c.o -MF CMakeFiles\cmTC_65922.dir\src.c.o.d -o CMakeFiles/cmTC_65922.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c:6:3: error: use of undeclared identifier 'choke'
+    6 |   choke
+      |   ^~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+int main(int argc, char *argv[]) {
+#if defined(__i386__) || defined(__i486__) || defined(__i586__) || defined(__i686__) ||defined( __i386) || defined(_M_IX86)
+  return 0;
+#else
+  choke
+#endif
+}
+
+Performing C SOURCE FILE Test CHECK_CPU_ARCHITECTURE_X64 failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d752b && [1/2] Building C object CMakeFiles/cmTC_d752b.dir/src.c.o
+FAILED: CMakeFiles/cmTC_d752b.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCHECK_CPU_ARCHITECTURE_X64  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_d752b.dir/src.c.o -MF CMakeFiles\cmTC_d752b.dir\src.c.o.d -o CMakeFiles/cmTC_d752b.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c:6:3: error: use of undeclared identifier 'choke'
+    6 |   choke
+      |   ^~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+int main(int argc, char *argv[]) {
+#if (defined(__amd64__) || defined(__amd64) || defined(__x86_64__) || defined(__x86_64) || defined(_M_X64) || defined(_M_AMD64)) && !defined(_M_ARM64EC)
+  return 0;
+#else
+  choke
+#endif
+}
+
+Performing C SOURCE FILE Test CHECK_CPU_ARCHITECTURE_ARM32 failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_006c3 && [1/2] Building C object CMakeFiles/cmTC_006c3.dir/src.c.o
+FAILED: CMakeFiles/cmTC_006c3.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCHECK_CPU_ARCHITECTURE_ARM32  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_006c3.dir/src.c.o -MF CMakeFiles\cmTC_006c3.dir\src.c.o.d -o CMakeFiles/cmTC_006c3.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c:6:3: error: use of undeclared identifier 'choke'
+    6 |   choke
+      |   ^~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+int main(int argc, char *argv[]) {
+#if defined(__arm__) || defined(_M_ARM)
+  return 0;
+#else
+  choke
+#endif
+}
+
+Performing C SOURCE FILE Test CHECK_CPU_ARCHITECTURE_ARM64EC failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1d781 && [1/2] Building C object CMakeFiles/cmTC_1d781.dir/src.c.o
+FAILED: CMakeFiles/cmTC_1d781.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCHECK_CPU_ARCHITECTURE_ARM64EC  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_1d781.dir/src.c.o -MF CMakeFiles\cmTC_1d781.dir\src.c.o.d -o CMakeFiles/cmTC_1d781.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c:6:3: error: use of undeclared identifier 'choke'
+    6 |   choke
+      |   ^~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+int main(int argc, char *argv[]) {
+#if defined(_M_ARM64EC)
+  return 0;
+#else
+  choke
+#endif
+}
+
+Performing C SOURCE FILE Test CHECK_CPU_ARCHITECTURE_LOONGARCH64 failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_cdc19 && [1/2] Building C object CMakeFiles/cmTC_cdc19.dir/src.c.o
+FAILED: CMakeFiles/cmTC_cdc19.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCHECK_CPU_ARCHITECTURE_LOONGARCH64  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_cdc19.dir/src.c.o -MF CMakeFiles\cmTC_cdc19.dir\src.c.o.d -o CMakeFiles/cmTC_cdc19.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c:6:3: error: use of undeclared identifier 'choke'
+    6 |   choke
+      |   ^~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+int main(int argc, char *argv[]) {
+#if defined(__loongarch64)
+  return 0;
+#else
+  choke
+#endif
+}
+
+Determining if the include file immintrin.h exists failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c0669 && [1/2] Building C object CMakeFiles/cmTC_c0669.dir/CheckIncludeFile.c.o
+FAILED: CMakeFiles/cmTC_c0669.dir/CheckIncludeFile.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_c0669.dir/CheckIncludeFile.c.o -MF CMakeFiles\cmTC_c0669.dir\CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_c0669.dir/CheckIncludeFile.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckIncludeFile.c
+In file included from C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckIncludeFile.c:1:
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/immintrin.h:14:2: error: "This header is only meant to be used on x86 and x64 architecture"
+   14 | #error "This header is only meant to be used on x86 and x64 architecture"
+      |  ^
+In file included from C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckIncludeFile.c:1:
+In file included from C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/immintrin.h:17:
+In file included from C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/x86gprintrin.h:14:
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/hresetintrin.h:42:27: error: invalid input constraint 'a' in asm
+   42 |   __asm__ ("hreset $0" :: "a"(__eax));
+      |                           ^
+In file included from C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckIncludeFile.c:1:
+In file included from C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/immintrin.h:20:
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:14:2: error: "This header is only meant to be used on x86 and x64 architecture"
+   14 | #error "This header is only meant to be used on x86 and x64 architecture"
+      |  ^
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:165:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  165 |     return __trunc64(__builtin_ia32_packsswb128(
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  166 |         (__v8hi)__builtin_shufflevector(__m1, __m2, 0, 1), (__v8hi){}));
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:191:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  191 |     return __trunc64(__builtin_ia32_packssdw128(
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  192 |         (__v4si)__builtin_shufflevector(__m1, __m2, 0, 1), (__v4si){}));
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:217:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  217 |     return __trunc64(__builtin_ia32_packuswb128(
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  218 |         (__v8hi)__builtin_shufflevector(__m1, __m2, 0, 1), (__v8hi){}));
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:707:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  707 |     return __trunc64(__builtin_ia32_pmaddwd128((__v8hi)__anyext128(__m1),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  708 |                                                (__v8hi)__anyext128(__m2)));
+      |                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:729:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  729 |     return __trunc64(__builtin_ia32_pmulhw128((__v8hi)__anyext128(__m1),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  730 |                                               (__v8hi)__anyext128(__m2)));
+      |                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:774:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  774 |     return __trunc64(__builtin_ia32_psllw128((__v8hi)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  775 |                                              (__v8hi)__anyext128(__count)));
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:797:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  797 |     return __trunc64(__builtin_ia32_psllwi128((__v8hi)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  798 |                                               __count));
+      |                                               ~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:821:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  821 |     return __trunc64(__builtin_ia32_pslld128((__v4si)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  822 |                                              (__v4si)__anyext128(__count)));
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:844:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  844 |     return __trunc64(__builtin_ia32_pslldi128((__v4si)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  845 |                                               __count));
+      |                                               ~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:865:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  865 |     return __trunc64(__builtin_ia32_psllq128((__v2di)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  866 |                                              (__v2di)__anyext128(__count)));
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:886:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  886 |     return __trunc64(__builtin_ia32_psllqi128((__v2di)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  887 |                                               __count));
+      |                                               ~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:911:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  911 |     return __trunc64(__builtin_ia32_psraw128((__v8hi)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  912 |                                              (__v8hi)__anyext128(__count)));
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:935:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  935 |     return __trunc64(__builtin_ia32_psrawi128((__v8hi)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  936 |                                               __count));
+      |                                               ~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:960:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  960 |     return __trunc64(__builtin_ia32_psrad128((__v4si)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  961 |                                              (__v4si)__anyext128(__count)));
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:984:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+  984 |     return __trunc64(__builtin_ia32_psradi128((__v4si)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  985 |                                               __count));
+      |                                               ~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:1008:12: error: invalid conversion between vector type '__v2di' (vector of 2 'long long' values) and integer type 'int' of different size
+ 1008 |     return __trunc64(__builtin_ia32_psrlw128((__v8hi)__anyext128(__m),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1009 |                                              (__v8hi)__anyext128(__count)));
+      |                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/mmintrin.h:59:35: note: expanded from macro '__trunc64'
+   59 |   (__m64) __builtin_shufflevector((__v2di)(x), __extension__(__v2di){}, 0)
+      |                                   ^~~~~~~~~~~
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.
+ninja: build stopped: subcommand failed.
+
+
+
+Performing C SOURCE FILE Test HAVE_ALTIVEC_H_HDR failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_55d60 && [1/2] Building C object CMakeFiles/cmTC_55d60.dir/src.c.o
+FAILED: CMakeFiles/cmTC_55d60.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DHAVE_ALTIVEC_H_HDR  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos" -maltivec -fPIE -MD -MT CMakeFiles/cmTC_55d60.dir/src.c.o -MF CMakeFiles\cmTC_55d60.dir\src.c.o.d -o CMakeFiles/cmTC_55d60.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+clang: error: unsupported option '-maltivec' for target 'aarch64-none-linux-android21'
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+          #include <altivec.h>
+          vector unsigned int vzero() {
+              return vec_splat_u32(0);
+          }
+          int main(int argc, char **argv) { return 0; }
+Performing C SOURCE FILE Test CPU_SUPPORTS_ALTIVEC failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_5842c && [1/2] Building C object CMakeFiles/cmTC_5842c.dir/src.c.o
+FAILED: CMakeFiles/cmTC_5842c.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCPU_SUPPORTS_ALTIVEC  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos" -maltivec -fPIE -MD -MT CMakeFiles/cmTC_5842c.dir/src.c.o -MF CMakeFiles\cmTC_5842c.dir\src.c.o.d -o CMakeFiles/cmTC_5842c.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+clang: error: unsupported option '-maltivec' for target 'aarch64-none-linux-android21'
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+          vector unsigned int vzero() {
+              return vec_splat_u32(0);
+          }
+          int main(int argc, char **argv) { return 0; }
+Determining if the _strrev exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_4da2d && [1/2] Building C object CMakeFiles/cmTC_4da2d.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_4da2d.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_4da2d.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_4da2d.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_4da2d.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_strrev'
+   14 |   return ((int*)(&_strrev))[argc];
+      |                   ^~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _strrev
+  return ((int*)(&_strrev))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _strupr exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_a24ee && [1/2] Building C object CMakeFiles/cmTC_a24ee.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_a24ee.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_a24ee.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_a24ee.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_a24ee.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_strupr'
+   14 |   return ((int*)(&_strupr))[argc];
+      |                   ^~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _strupr
+  return ((int*)(&_strupr))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _strlwr exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d09ed && [1/2] Building C object CMakeFiles/cmTC_d09ed.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_d09ed.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_d09ed.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_d09ed.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_d09ed.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_strlwr'
+   14 |   return ((int*)(&_strlwr))[argc];
+      |                   ^~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _strlwr
+  return ((int*)(&_strlwr))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the index exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_35327 && [1/2] Building C object CMakeFiles/cmTC_35327.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_35327.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_35327.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_35327.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_35327.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: call to undeclared library function 'index' with type 'char *(const char *, int)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+   14 |   return ((int*)(&index))[argc];
+      |                   ^
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: note: include the header <strings.h> or explicitly provide a declaration for 'index'
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef index
+  return ((int*)(&index))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the rindex exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_00c3e && [1/2] Building C object CMakeFiles/cmTC_00c3e.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_00c3e.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_00c3e.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_00c3e.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_00c3e.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: call to undeclared library function 'rindex' with type 'char *(const char *, int)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+   14 |   return ((int*)(&rindex))[argc];
+      |                   ^
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: note: include the header <strings.h> or explicitly provide a declaration for 'rindex'
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef rindex
+  return ((int*)(&rindex))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the itoa exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c42d1 && [1/2] Building C object CMakeFiles/cmTC_c42d1.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_c42d1.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_c42d1.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_c42d1.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_c42d1.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier 'itoa'
+   14 |   return ((int*)(&itoa))[argc];
+      |                   ^~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef itoa
+  return ((int*)(&itoa))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _ltoa exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_9578f && [1/2] Building C object CMakeFiles/cmTC_9578f.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_9578f.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_9578f.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_9578f.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_9578f.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_ltoa'
+   14 |   return ((int*)(&_ltoa))[argc];
+      |                   ^~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _ltoa
+  return ((int*)(&_ltoa))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _uitoa exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7eacd && [1/2] Building C object CMakeFiles/cmTC_7eacd.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_7eacd.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_7eacd.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_7eacd.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_7eacd.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_uitoa'
+   14 |   return ((int*)(&_uitoa))[argc];
+      |                   ^~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _uitoa
+  return ((int*)(&_uitoa))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _ultoa exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d4ffa && [1/2] Building C object CMakeFiles/cmTC_d4ffa.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_d4ffa.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_d4ffa.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_d4ffa.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_d4ffa.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_ultoa'
+   14 |   return ((int*)(&_ultoa))[argc];
+      |                   ^~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _ultoa
+  return ((int*)(&_ultoa))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _i64toa exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_65ad9 && [1/2] Building C object CMakeFiles/cmTC_65ad9.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_65ad9.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_65ad9.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_65ad9.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_65ad9.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_i64toa'
+   14 |   return ((int*)(&_i64toa))[argc];
+      |                   ^~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _i64toa
+  return ((int*)(&_i64toa))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _ui64toa exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_3a97a && [1/2] Building C object CMakeFiles/cmTC_3a97a.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_3a97a.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_3a97a.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_3a97a.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_3a97a.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_ui64toa'
+   14 |   return ((int*)(&_ui64toa))[argc];
+      |                   ^~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _ui64toa
+  return ((int*)(&_ui64toa))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _stricmp exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_b91a0 && [1/2] Building C object CMakeFiles/cmTC_b91a0.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_b91a0.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_b91a0.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_b91a0.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_b91a0.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_stricmp'
+   14 |   return ((int*)(&_stricmp))[argc];
+      |                   ^~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _stricmp
+  return ((int*)(&_stricmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _strnicmp exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_b1ef4 && [1/2] Building C object CMakeFiles/cmTC_b1ef4.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_b1ef4.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_b1ef4.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_b1ef4.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_b1ef4.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_strnicmp'; did you mean 'strncmp'?
+   14 |   return ((int*)(&_strnicmp))[argc];
+      |                   ^~~~~~~~~
+      |                   strncmp
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/string.h:202:5: note: 'strncmp' declared here
+  202 | int strncmp(const char* _Nonnull __lhs, const char* _Nonnull __rhs, size_t __n) __attribute_pure__;
+      |     ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _strnicmp
+  return ((int*)(&_strnicmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _wcsdup exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_2f130 && [1/2] Building C object CMakeFiles/cmTC_2f130.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_2f130.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_2f130.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_2f130.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_2f130.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_wcsdup'; did you mean 'wcsdup'?
+   14 |   return ((int*)(&_wcsdup))[argc];
+      |                   ^~~~~~~
+      |                   wcsdup
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/wchar.h:177:20: note: 'wcsdup' declared here
+  177 | wchar_t* _Nullable wcsdup(const wchar_t* _Nonnull __s);
+      |                    ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _wcsdup
+  return ((int*)(&_wcsdup))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _wcsicmp exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_529be && [1/2] Building C object CMakeFiles/cmTC_529be.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_529be.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_529be.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_529be.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_529be.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_wcsicmp'
+   14 |   return ((int*)(&_wcsicmp))[argc];
+      |                   ^~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _wcsicmp
+  return ((int*)(&_wcsicmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _wcsnicmp exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_b897e && [1/2] Building C object CMakeFiles/cmTC_b897e.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_b897e.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_b897e.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_b897e.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_b897e.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier '_wcsnicmp'; did you mean 'wcsncmp'?
+   14 |   return ((int*)(&_wcsnicmp))[argc];
+      |                   ^~~~~~~~~
+      |                   wcsncmp
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/wchar.h:121:5: note: 'wcsncmp' declared here
+  121 | int wcsncmp(const wchar_t* _Nonnull __lhs, const wchar_t* _Nonnull __rhs, size_t __n);
+      |     ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _wcsnicmp
+  return ((int*)(&_wcsnicmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the fopen64 exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7e38e && [1/2] Building C object CMakeFiles/cmTC_7e38e.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_7e38e.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_7e38e.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_7e38e.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_7e38e.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier 'fopen64'; did you mean 'fopen'?
+   14 |   return ((int*)(&fopen64))[argc];
+      |                   ^~~~~~~
+      |                   fopen
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/stdio.h:334:29: note: 'fopen' declared here
+  334 | __nodiscard FILE* _Nullable fopen(const char* _Nonnull __path, const char* _Nonnull __mode);
+      |                             ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fopen64
+  return ((int*)(&fopen64))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the fseeko64 exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1fb5c && [1/2] Building C object CMakeFiles/cmTC_1fb5c.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_1fb5c.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_1fb5c.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_1fb5c.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_1fb5c.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:14:19: error: use of undeclared identifier 'fseeko64'; did you mean 'fseeko'?
+   14 |   return ((int*)(&fseeko64))[argc];
+      |                   ^~~~~~~~
+      |                   fseeko
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/stdio.h:297:5: note: 'fseeko' declared here
+  297 | int fseeko(FILE* _Nonnull __fp, off_t __offset, int __whence);
+      |     ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fseeko64
+  return ((int*)(&fseeko64))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sigtimedwait exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_f91d0 && [1/2] Building C object CMakeFiles/cmTC_f91d0.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_f91d0.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_f91d0.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_f91d0.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_f91d0.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:8:19: error: use of undeclared identifier 'sigtimedwait'
+    8 |   return ((int*)(&sigtimedwait))[argc];
+      |                   ^~~~~~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <signal.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sigtimedwait
+  return ((int*)(&sigtimedwait))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sysctlbyname exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_8553b && [1/2] Building C object CMakeFiles/cmTC_8553b.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_8553b.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_8553b.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_8553b.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_8553b.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:3:10: fatal error: 'sys/sysctl.h' file not found
+    3 | #include <sys/sysctl.h>
+      |          ^~~~~~~~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <sys/types.h>
+#include <sys/sysctl.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sysctlbyname
+  return ((int*)(&sysctlbyname))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the elf_aux_info exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_75611 && [1/2] Building C object CMakeFiles/cmTC_75611.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_75611.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_75611.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_75611.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_75611.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:8:19: error: use of undeclared identifier 'elf_aux_info'
+    8 |   return ((int*)(&elf_aux_info))[argc];
+      |                   ^~~~~~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <sys/auxv.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef elf_aux_info
+  return ((int*)(&elf_aux_info))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the memfd_create exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_504ca && [1/2] Building C object CMakeFiles/cmTC_504ca.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_504ca.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_504ca.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_504ca.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_504ca.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:8:19: error: use of undeclared identifier 'memfd_create'
+    8 |   return ((int*)(&memfd_create))[argc];
+      |                   ^~~~~~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <sys/mman.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef memfd_create
+  return ((int*)(&memfd_create))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Performing C SOURCE FILE Test ICONV_IN_LIBC failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_6f9fb && [1/2] Building C object CMakeFiles/cmTC_6f9fb.dir/src.c.o
+FAILED: CMakeFiles/cmTC_6f9fb.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DICONV_IN_LIBC  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_6f9fb.dir/src.c.o -MF CMakeFiles\cmTC_6f9fb.dir\src.c.o.d -o CMakeFiles/cmTC_6f9fb.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c:6:21: error: call to undeclared function 'iconv_open'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    6 |             return !iconv_open(NULL,NULL);
+      |                     ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+        #define LIBICONV_PLUG 1 /* in case libiconv header is in include path */
+        #include <stddef.h>
+        #include <iconv.h>
+        int main(int argc, char **argv) {
+            return !iconv_open(NULL,NULL);
+        }
+Performing C SOURCE FILE Test ICONV_IN_LIBICONV failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_5e3b5 && [1/2] Building C object CMakeFiles/cmTC_5e3b5.dir/src.c.o
+FAILED: CMakeFiles/cmTC_5e3b5.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DICONV_IN_LIBICONV  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_5e3b5.dir/src.c.o -MF CMakeFiles\cmTC_5e3b5.dir\src.c.o.d -o CMakeFiles/cmTC_5e3b5.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c:5:21: error: call to undeclared function 'iconv_open'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    5 |             return !iconv_open(NULL,NULL);
+      |                     ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+
+        #include <stddef.h>
+        #include <iconv.h>
+        int main(int argc, char **argv) {
+            return !iconv_open(NULL,NULL);
+        }
+Determining if the alloca exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_20b3d && [1/2] Building C object CMakeFiles/cmTC_20b3d.dir/CheckSymbolExists.c.o
+FAILED: CMakeFiles/cmTC_20b3d.dir/CheckSymbolExists.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_20b3d.dir/CheckSymbolExists.c.o -MF CMakeFiles\cmTC_20b3d.dir\CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_20b3d.dir/CheckSymbolExists.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:8:19: error: call to undeclared library function 'alloca' with type 'void *(unsigned long)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+    8 |   return ((int*)(&alloca))[argc];
+      |                   ^
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:8:19: note: include the header <stdlib.h> or explicitly provide a declaration for 'alloca'
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <malloc.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef alloca
+  return ((int*)(&alloca))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Performing C SOURCE FILE Test HAVE_ARM_MODE failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_2117e && [1/2] Building C object CMakeFiles/cmTC_2117e.dir/src.c.o
+FAILED: CMakeFiles/cmTC_2117e.dir/src.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DHAVE_ARM_MODE  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos" -Werror=unused-command-line-argument -fPIE   -marm -MD -MT CMakeFiles/cmTC_2117e.dir/src.c.o -MF CMakeFiles\cmTC_2117e.dir\src.c.o.d -o CMakeFiles/cmTC_2117e.dir/src.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp/src.c
+clang: error: unsupported option '-mno-thumb' for target 'aarch64-none-linux-android21'
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+int main(void) { return 0; }
+Determining if files pthread_np.h exist failed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_bac08 && [1/2] Building C object CMakeFiles/cmTC_bac08.dir/HAVE_PTHREAD_NP_H.c.o
+FAILED: CMakeFiles/cmTC_bac08.dir/HAVE_PTHREAD_NP_H.c.o 
+C:\Users\ALEXIS\AppData\Local\Android\Sdk\ndk\30.0.16248370\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --target=aarch64-none-linux-android21 --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -idirafter "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10/src/video/khronos"  -D_GNU_SOURCE=1 -fPIE -MD -MT CMakeFiles/cmTC_bac08.dir/HAVE_PTHREAD_NP_H.c.o -MF CMakeFiles\cmTC_bac08.dir\HAVE_PTHREAD_NP_H.c.o.d -o CMakeFiles/cmTC_bac08.dir/HAVE_PTHREAD_NP_H.c.o -c C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CheckIncludeFiles/HAVE_PTHREAD_NP_H.c
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/CMakeFiles/CheckIncludeFiles/HAVE_PTHREAD_NP_H.c:2:10: fatal error: 'pthread_np.h' file not found
+    2 | #include <pthread_np.h>
+      |          ^~~~~~~~~~~~~~
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source:
+/* */
+#include <pthread_np.h>
+
+
+int main(void){return 0;}
+

@@ -1,0 +1,3168 @@
+The target system is: Android - 1 - aarch64
+The host system is: Windows - 10.0.19045 - AMD64
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-Wformat;-Werror=format-security;
+Id flags: -c;--target=aarch64-none-linux-android21 
+
+The output was:
+0
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+
+The C compiler identification is Clang, found in "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.o"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-Wformat;-Werror=format-security;;
+Id flags: -c;--target=aarch64-none-linux-android21 
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+
+The CXX compiler identification is Clang, found in "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.o"
+
+Detecting C compiler ABI info compiled with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c0989 && [1/2] Building C object CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o
+Android (16134705, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin
+ (in-process)
+ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -enable-tlsdesc -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -resource-dir C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21 -dependency-file "CMakeFiles\\cmTC_c0989.dir\\CMakeCCompilerABI.c.o.d" -MT CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o -x c C:/Users/ALEXIS/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCCompilerABI.c
+clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-w64-windows-gnu
+ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include"
+ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include
+ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android
+ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include
+End of search list.
+[2/2] Linking C executable cmTC_c0989
+Android (16134705, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin
+ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/ld.lld" --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --no-rosegment --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_c0989 C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o
+
+
+
+Parsed C implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include]
+    add: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android]
+    add: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+  end of search list found
+  collapse include dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include]
+  collapse include dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android]
+  collapse include dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+  implicit include dirs: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+
+
+Parsed C implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld\.lld\.exe|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c0989 && [1/2] Building C object CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o]
+  ignore line: [Android (16134705  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin]
+  ignore line: [ (in-process)]
+  ignore line: [ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -enable-tlsdesc -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -resource-dir C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21 -dependency-file "CMakeFiles\\cmTC_c0989.dir\\CMakeCCompilerABI.c.o.d" -MT CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o -x c C:/Users/ALEXIS/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCCompilerABI.c]
+  ignore line: [clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-w64-windows-gnu]
+  ignore line: [ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include"]
+  ignore line: [ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include]
+  ignore line: [ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android]
+  ignore line: [ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+  ignore line: [End of search list.]
+  ignore line: [[2/2] Linking C executable cmTC_c0989]
+  ignore line: [Android (16134705  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin]
+  link line: [ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/ld.lld" --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --no-rosegment --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_c0989 C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/ld.lld] ==> ignore
+    arg [--sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot] ==> ignore
+    arg [-EL] ==> ignore
+    arg [--fix-cortex-a53-843419] ==> ignore
+    arg [-znow] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-zmax-page-size=16384] ==> ignore
+    arg [--no-rosegment] ==> ignore
+    arg [--hash-style=both] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-m] ==> ignore
+    arg [aarch64linux] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/system/bin/linker64] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_c0989] ==> ignore
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o] ==> obj [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+    arg [--build-id=sha1] ==> ignore
+    arg [--no-rosegment] ==> ignore
+    arg [--no-undefined-version] ==> ignore
+    arg [--fatal-warnings] ==> ignore
+    arg [--no-undefined] ==> ignore
+    arg [CMakeFiles/cmTC_c0989.dir/CMakeCCompilerABI.c.o] ==> ignore
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [-lc] ==> lib [c]
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o] ==> obj [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  remove lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  remove lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+  implicit libs: [-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+  implicit objs: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  implicit dirs: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+  implicit fwks: []
+
+
+Detecting CXX compiler ABI info compiled with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_5529e && [1/2] Building CXX object CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o
+Android (16134705, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin
+ (in-process)
+ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -enable-tlsdesc -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -resource-dir C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21 -dependency-file "CMakeFiles\\cmTC_5529e.dir\\CMakeCXXCompilerABI.cpp.o.d" -MT CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1 -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o -x c++ C:/Users/ALEXIS/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-w64-windows-gnu
+ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include"
+ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1
+ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include
+ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android
+ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include
+End of search list.
+[2/2] Linking CXX executable cmTC_5529e
+Android (16134705, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin
+ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/ld.lld" --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --no-rosegment --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_5529e C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o
+
+
+
+Parsed CXX implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1]
+    add: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include]
+    add: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android]
+    add: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+  end of search list found
+  collapse include dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1]
+  collapse include dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include]
+  collapse include dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android]
+  collapse include dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+  implicit include dirs: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+
+
+Parsed CXX implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld\.lld\.exe|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_5529e && [1/2] Building CXX object CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o]
+  ignore line: [Android (16134705  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin]
+  ignore line: [ (in-process)]
+  ignore line: [ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -enable-tlsdesc -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp -resource-dir C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21 -dependency-file "CMakeFiles\\cmTC_5529e.dir\\CMakeCXXCompilerABI.cpp.o.d" -MT CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1 -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include -internal-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o -x c++ C:/Users/ALEXIS/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp]
+  ignore line: [clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-w64-windows-gnu]
+  ignore line: [ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include"]
+  ignore line: [ignoring nonexistent directory "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1]
+  ignore line: [ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include]
+  ignore line: [ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android]
+  ignore line: [ C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+  ignore line: [End of search list.]
+  ignore line: [[2/2] Linking CXX executable cmTC_5529e]
+  ignore line: [Android (16134705  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin]
+  link line: [ "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/ld.lld" --sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --no-rosegment --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_5529e C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android -LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/ld.lld] ==> ignore
+    arg [--sysroot=C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot] ==> ignore
+    arg [-EL] ==> ignore
+    arg [--fix-cortex-a53-843419] ==> ignore
+    arg [-znow] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-zmax-page-size=16384] ==> ignore
+    arg [--no-rosegment] ==> ignore
+    arg [--hash-style=both] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-m] ==> ignore
+    arg [aarch64linux] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/system/bin/linker64] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_5529e] ==> ignore
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o] ==> obj [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android]
+    arg [-LC:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+    arg [--build-id=sha1] ==> ignore
+    arg [--no-rosegment] ==> ignore
+    arg [--no-undefined-version] ==> ignore
+    arg [--fatal-warnings] ==> ignore
+    arg [--no-undefined] ==> ignore
+    arg [CMakeFiles/cmTC_5529e.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+    arg [-Bstatic] ==> search static
+    arg [-lc++] ==> lib [c++]
+    arg [-Bdynamic] ==> search dynamic
+    arg [-lm] ==> lib [m]
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [-lc] ==> lib [c]
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o] ==> obj [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  remove lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  remove lib [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android]
+  collapse library dir [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+  implicit libs: [c++;m;-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+  implicit objs: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  implicit dirs: [C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/lib/linux/aarch64;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android/21;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/aarch64-linux-android;C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+  implicit fwks: []
+
+
+Performing C SOURCE FILE Test CHECK_CPU_ARCHITECTURE_ARM64 succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_2609b && [1/2] Building C object CMakeFiles/cmTC_2609b.dir/src.c.o
+[2/2] Linking C executable cmTC_2609b
+
+
+Source file was:
+
+int main(int argc, char *argv[]) {
+#if defined(__aarch64__) || defined(_M_ARM64)
+  return 0;
+#else
+  choke
+#endif
+}
+
+Performing C SOURCE FILE Test HAVE_GCC_WALL succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_ed15a && [1/2] Building C object CMakeFiles/cmTC_ed15a.dir/src.c.o
+[2/2] Linking C executable cmTC_ed15a
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_WUNDEF succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_ca667 && [1/2] Building C object CMakeFiles/cmTC_ca667.dir/src.c.o
+[2/2] Linking C executable cmTC_ca667
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_NO_STRICT_ALIASING succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_69919 && [1/2] Building C object CMakeFiles/cmTC_69919.dir/src.c.o
+[2/2] Linking C executable cmTC_69919
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_WDOCUMENTATION succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_3d3b7 && [1/2] Building C object CMakeFiles/cmTC_3d3b7.dir/src.c.o
+[2/2] Linking C executable cmTC_3d3b7
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_WDOCUMENTATION_UNKNOWN_COMMAND succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d5542 && [1/2] Building C object CMakeFiles/cmTC_d5542.dir/src.c.o
+[2/2] Linking C executable cmTC_d5542
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_COMMENT_BLOCK_COMMANDS succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_0df7e && [1/2] Building C object CMakeFiles/cmTC_0df7e.dir/src.c.o
+[2/2] Linking C executable cmTC_0df7e
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_WDECLARATION_AFTER_STATEMENT succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_85ebc && [1/2] Building C object CMakeFiles/cmTC_85ebc.dir/src.c.o
+[2/2] Linking C executable cmTC_85ebc
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_ATOMICS succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_996e1 && [1/2] Building C object CMakeFiles/cmTC_996e1.dir/src.c.o
+[2/2] Linking C executable cmTC_996e1
+
+
+Source file was:
+int main(int argc, char **argv) {
+        int a;
+        void *x, *y, *z;
+        __sync_lock_test_and_set(&a, 4);
+        __sync_lock_test_and_set(&x, y);
+        __sync_fetch_and_add(&a, 1);
+        __sync_bool_compare_and_swap(&a, 5, 10);
+        __sync_bool_compare_and_swap(&x, y, z);
+        return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_FVISIBILITY succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_6c4e5 && [1/2] Building C object CMakeFiles/cmTC_6c4e5.dir/src.c.o
+[2/2] Linking C executable cmTC_6c4e5
+
+
+Source file was:
+
+      #if !defined(__GNUC__) || __GNUC__ < 4
+      #error SDL only uses visibility attributes in GCC 4 or newer
+      #endif
+      int main(int argc, char **argv) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_WSHADOW succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1a03c && [1/2] Building C object CMakeFiles/cmTC_1a03c.dir/src.c.o
+[2/2] Linking C executable cmTC_1a03c
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_GCC_WUNUSED_LOCAL_TYPEDEFS succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d530b && [1/2] Building C object CMakeFiles/cmTC_d530b.dir/src.c.o
+[2/2] Linking C executable cmTC_d530b
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test HAVE_NO_UNDEFINED succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_71431 && [1/2] Building C object CMakeFiles/cmTC_71431.dir/src.c.o
+clang: warning: -Wl,--no-undefined: 'linker' input unused [-Wunused-command-line-argument]
+[2/2] Linking C executable cmTC_71431
+
+
+Source file was:
+int main(void) { return 0; }
+Determining if the include file ctype.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d03bf && [1/2] Building C object CMakeFiles/cmTC_d03bf.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_d03bf
+
+
+
+Determining if the include file float.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_737cf && [1/2] Building C object CMakeFiles/cmTC_737cf.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_737cf
+
+
+
+Determining if the include file iconv.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7f8c9 && [1/2] Building C object CMakeFiles/cmTC_7f8c9.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_7f8c9
+
+
+
+Determining if the include file inttypes.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_fc172 && [1/2] Building C object CMakeFiles/cmTC_fc172.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_fc172
+
+
+
+Determining if the include file limits.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_44d61 && [1/2] Building C object CMakeFiles/cmTC_44d61.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_44d61
+
+
+
+Determining if the include file malloc.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_9f59f && [1/2] Building C object CMakeFiles/cmTC_9f59f.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_9f59f
+
+
+
+Determining if the include file math.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_6d014 && [1/2] Building C object CMakeFiles/cmTC_6d014.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_6d014
+
+
+
+Determining if the include file memory.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_a8da4 && [1/2] Building C object CMakeFiles/cmTC_a8da4.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_a8da4
+
+
+
+Determining if the include file signal.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_330e4 && [1/2] Building C object CMakeFiles/cmTC_330e4.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_330e4
+
+
+
+Determining if the include file stdarg.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_65d04 && [1/2] Building C object CMakeFiles/cmTC_65d04.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_65d04
+
+
+
+Determining if the include file stddef.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_e7e56 && [1/2] Building C object CMakeFiles/cmTC_e7e56.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_e7e56
+
+
+
+Determining if the include file stdint.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7faf4 && [1/2] Building C object CMakeFiles/cmTC_7faf4.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_7faf4
+
+
+
+Determining if the include file stdio.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_0f8e1 && [1/2] Building C object CMakeFiles/cmTC_0f8e1.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_0f8e1
+
+
+
+Determining if the include file stdlib.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_46463 && [1/2] Building C object CMakeFiles/cmTC_46463.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_46463
+
+
+
+Determining if the include file string.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_497f2 && [1/2] Building C object CMakeFiles/cmTC_497f2.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_497f2
+
+
+
+Determining if the include file strings.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c6ea0 && [1/2] Building C object CMakeFiles/cmTC_c6ea0.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_c6ea0
+
+
+
+Determining if the include file sys/types.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7984e && [1/2] Building C object CMakeFiles/cmTC_7984e.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_7984e
+
+
+
+Determining if the include file wchar.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_822e3 && [1/2] Building C object CMakeFiles/cmTC_822e3.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_822e3
+
+
+
+Determining if files stddef.h;stdarg.h;stdlib.h;string.h;stdio.h;wchar.h;float.h exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_63562 && [1/2] Building C object CMakeFiles/cmTC_63562.dir/STDC_HEADERS.c.o
+[2/2] Linking C executable cmTC_63562
+
+
+
+Determining if the M_PI exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_37415 && [1/2] Building C object CMakeFiles/cmTC_37415.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_37415
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef M_PI
+  return ((int*)(&M_PI))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Performing C SOURCE FILE Test HAVE_MPROTECT succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_0c997 && [1/2] Building C object CMakeFiles/cmTC_0c997.dir/src.c.o
+[2/2] Linking C executable cmTC_0c997
+
+
+Source file was:
+#include <sys/types.h>
+                             #include <sys/mman.h>
+                             int main(void) { return 0; }
+Determining if the strtod exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_9df0f && [1/2] Building C object CMakeFiles/cmTC_9df0f.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_9df0f
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strtod
+  return ((int*)(&strtod))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the malloc exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_a2d8b && [1/2] Building C object CMakeFiles/cmTC_a2d8b.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_a2d8b
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef malloc
+  return ((int*)(&malloc))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the calloc exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_e35b4 && [1/2] Building C object CMakeFiles/cmTC_e35b4.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_e35b4
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef calloc
+  return ((int*)(&calloc))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the realloc exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_ad88e && [1/2] Building C object CMakeFiles/cmTC_ad88e.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_ad88e
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef realloc
+  return ((int*)(&realloc))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the free exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_04abd && [1/2] Building C object CMakeFiles/cmTC_04abd.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_04abd
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef free
+  return ((int*)(&free))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the getenv exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_741ec && [1/2] Building C object CMakeFiles/cmTC_741ec.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_741ec
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef getenv
+  return ((int*)(&getenv))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the setenv exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c0326 && [1/2] Building C object CMakeFiles/cmTC_c0326.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_c0326
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef setenv
+  return ((int*)(&setenv))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the putenv exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_4386b && [1/2] Building C object CMakeFiles/cmTC_4386b.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_4386b
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef putenv
+  return ((int*)(&putenv))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the unsetenv exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_89bc0 && [1/2] Building C object CMakeFiles/cmTC_89bc0.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_89bc0
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef unsetenv
+  return ((int*)(&unsetenv))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the bsearch exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d5735 && [1/2] Building C object CMakeFiles/cmTC_d5735.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_d5735
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef bsearch
+  return ((int*)(&bsearch))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the qsort exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_556d6 && [1/2] Building C object CMakeFiles/cmTC_556d6.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_556d6
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef qsort
+  return ((int*)(&qsort))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the abs exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_65506 && [1/2] Building C object CMakeFiles/cmTC_65506.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_65506
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef abs
+  return ((int*)(&abs))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the bcopy exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_89da3 && [1/2] Building C object CMakeFiles/cmTC_89da3.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_89da3
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef bcopy
+  return ((int*)(&bcopy))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the memset exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_9e659 && [1/2] Building C object CMakeFiles/cmTC_9e659.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_9e659
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef memset
+  return ((int*)(&memset))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the memcpy exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_049f4 && [1/2] Building C object CMakeFiles/cmTC_049f4.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_049f4
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef memcpy
+  return ((int*)(&memcpy))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the memmove exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_96884 && [1/2] Building C object CMakeFiles/cmTC_96884.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_96884
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef memmove
+  return ((int*)(&memmove))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the memcmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_a9e7d && [1/2] Building C object CMakeFiles/cmTC_a9e7d.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_a9e7d
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef memcmp
+  return ((int*)(&memcmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strlen exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_6a5da && [1/2] Building C object CMakeFiles/cmTC_6a5da.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_6a5da
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strlen
+  return ((int*)(&strlen))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strlcpy exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d3771 && [1/2] Building C object CMakeFiles/cmTC_d3771.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_d3771
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strlcpy
+  return ((int*)(&strlcpy))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strlcat exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_0c4a5 && [1/2] Building C object CMakeFiles/cmTC_0c4a5.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_0c4a5
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strlcat
+  return ((int*)(&strlcat))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strchr exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7880f && [1/2] Building C object CMakeFiles/cmTC_7880f.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_7880f
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strchr
+  return ((int*)(&strchr))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strrchr exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_933e8 && [1/2] Building C object CMakeFiles/cmTC_933e8.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_933e8
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strrchr
+  return ((int*)(&strrchr))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strstr exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_54883 && [1/2] Building C object CMakeFiles/cmTC_54883.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_54883
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strstr
+  return ((int*)(&strstr))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strtok_r exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_9953e && [1/2] Building C object CMakeFiles/cmTC_9953e.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_9953e
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strtok_r
+  return ((int*)(&strtok_r))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strtol exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_f1457 && [1/2] Building C object CMakeFiles/cmTC_f1457.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_f1457
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strtol
+  return ((int*)(&strtol))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strtoul exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_91e2c && [1/2] Building C object CMakeFiles/cmTC_91e2c.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_91e2c
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strtoul
+  return ((int*)(&strtoul))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strtoll exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_46ec7 && [1/2] Building C object CMakeFiles/cmTC_46ec7.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_46ec7
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strtoll
+  return ((int*)(&strtoll))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strtoull exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1ea18 && [1/2] Building C object CMakeFiles/cmTC_1ea18.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_1ea18
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strtoull
+  return ((int*)(&strtoull))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the atoi exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_66b6c && [1/2] Building C object CMakeFiles/cmTC_66b6c.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_66b6c
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef atoi
+  return ((int*)(&atoi))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the atof exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1c6e0 && [1/2] Building C object CMakeFiles/cmTC_1c6e0.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_1c6e0
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef atof
+  return ((int*)(&atof))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strcmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_3cdbf && [1/2] Building C object CMakeFiles/cmTC_3cdbf.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_3cdbf
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strcmp
+  return ((int*)(&strcmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strncmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_6c296 && [1/2] Building C object CMakeFiles/cmTC_6c296.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_6c296
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strncmp
+  return ((int*)(&strncmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strcasecmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_99843 && [1/2] Building C object CMakeFiles/cmTC_99843.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_99843
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strcasecmp
+  return ((int*)(&strcasecmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strncasecmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_ed534 && [1/2] Building C object CMakeFiles/cmTC_ed534.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_ed534
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strncasecmp
+  return ((int*)(&strncasecmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the strcasestr exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_90874 && [1/2] Building C object CMakeFiles/cmTC_90874.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_90874
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef strcasestr
+  return ((int*)(&strcasestr))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcscmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_aff5c && [1/2] Building C object CMakeFiles/cmTC_aff5c.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_aff5c
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcscmp
+  return ((int*)(&wcscmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcsdup exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_70a03 && [1/2] Building C object CMakeFiles/cmTC_70a03.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_70a03
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcsdup
+  return ((int*)(&wcsdup))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcslcat exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_56bd4 && [1/2] Building C object CMakeFiles/cmTC_56bd4.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_56bd4
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcslcat
+  return ((int*)(&wcslcat))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcslcpy exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_9f989 && [1/2] Building C object CMakeFiles/cmTC_9f989.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_9f989
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcslcpy
+  return ((int*)(&wcslcpy))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcslen exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_78d33 && [1/2] Building C object CMakeFiles/cmTC_78d33.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_78d33
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcslen
+  return ((int*)(&wcslen))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcsncmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_fc072 && [1/2] Building C object CMakeFiles/cmTC_fc072.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_fc072
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcsncmp
+  return ((int*)(&wcsncmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcsstr exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7b300 && [1/2] Building C object CMakeFiles/cmTC_7b300.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_7b300
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcsstr
+  return ((int*)(&wcsstr))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcscasecmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_40bc7 && [1/2] Building C object CMakeFiles/cmTC_40bc7.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_40bc7
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcscasecmp
+  return ((int*)(&wcscasecmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the wcsncasecmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_9f107 && [1/2] Building C object CMakeFiles/cmTC_9f107.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_9f107
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef wcsncasecmp
+  return ((int*)(&wcsncasecmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sscanf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c169f && [1/2] Building C object CMakeFiles/cmTC_c169f.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_c169f
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sscanf
+  return ((int*)(&sscanf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the vsscanf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_10972 && [1/2] Building C object CMakeFiles/cmTC_10972.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_10972
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef vsscanf
+  return ((int*)(&vsscanf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the vsnprintf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_51658 && [1/2] Building C object CMakeFiles/cmTC_51658.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_51658
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef vsnprintf
+  return ((int*)(&vsnprintf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the fseeko exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_e3cca && [1/2] Building C object CMakeFiles/cmTC_e3cca.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_e3cca
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fseeko
+  return ((int*)(&fseeko))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the _Exit exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1481f && [1/2] Building C object CMakeFiles/cmTC_1481f.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_1481f
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stddef.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <wchar.h>
+#include <float.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef _Exit
+  return ((int*)(&_Exit))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sigaction exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_f9ee2 && [1/2] Building C object CMakeFiles/cmTC_f9ee2.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_f9ee2
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <signal.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sigaction
+  return ((int*)(&sigaction))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the setjmp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_70a38 && [1/2] Building C object CMakeFiles/cmTC_70a38.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_70a38
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <setjmp.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef setjmp
+  return ((int*)(&setjmp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the nanosleep exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_239f4 && [1/2] Building C object CMakeFiles/cmTC_239f4.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_239f4
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <time.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef nanosleep
+  return ((int*)(&nanosleep))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sysconf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_a1ec5 && [1/2] Building C object CMakeFiles/cmTC_a1ec5.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_a1ec5
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <unistd.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sysconf
+  return ((int*)(&sysconf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the getauxval exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_f8774 && [1/2] Building C object CMakeFiles/cmTC_f8774.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_f8774
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <sys/auxv.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef getauxval
+  return ((int*)(&getauxval))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the poll exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_b21d0 && [1/2] Building C object CMakeFiles/cmTC_b21d0.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_b21d0
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <poll.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef poll
+  return ((int*)(&poll))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the posix_fallocate exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_a8135 && [1/2] Building C object CMakeFiles/cmTC_a8135.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_a8135
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <fcntl.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef posix_fallocate
+  return ((int*)(&posix_fallocate))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the function pow exists in the m passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_34f33 && [1/2] Building C object CMakeFiles/cmTC_34f33.dir/CheckFunctionExists.c.o
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: warning: incompatible redeclaration of library function 'pow' [-Wincompatible-library-redeclaration]
+    7 |   CHECK_FUNCTION_EXISTS(void);
+      |   ^
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS pow
+      |                               ^
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: note: 'pow' is a builtin with type 'double (double, double)'
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS pow
+      |                               ^
+1 warning generated.
+[2/2] Linking C executable cmTC_34f33
+
+
+
+Determining if the atan exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_b4e4e && [1/2] Building C object CMakeFiles/cmTC_b4e4e.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_b4e4e
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef atan
+  return ((int*)(&atan))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the atan2 exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_2264f && [1/2] Building C object CMakeFiles/cmTC_2264f.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_2264f
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef atan2
+  return ((int*)(&atan2))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the atanf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1ead5 && [1/2] Building C object CMakeFiles/cmTC_1ead5.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_1ead5
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef atanf
+  return ((int*)(&atanf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the atan2f exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d2660 && [1/2] Building C object CMakeFiles/cmTC_d2660.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_d2660
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef atan2f
+  return ((int*)(&atan2f))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the ceil exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_ae3fb && [1/2] Building C object CMakeFiles/cmTC_ae3fb.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_ae3fb
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef ceil
+  return ((int*)(&ceil))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the ceilf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_49978 && [1/2] Building C object CMakeFiles/cmTC_49978.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_49978
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef ceilf
+  return ((int*)(&ceilf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the copysign exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_4ef89 && [1/2] Building C object CMakeFiles/cmTC_4ef89.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_4ef89
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef copysign
+  return ((int*)(&copysign))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the copysignf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_59d50 && [1/2] Building C object CMakeFiles/cmTC_59d50.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_59d50
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef copysignf
+  return ((int*)(&copysignf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the cos exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_167ec && [1/2] Building C object CMakeFiles/cmTC_167ec.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_167ec
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef cos
+  return ((int*)(&cos))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the cosf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_8f3f1 && [1/2] Building C object CMakeFiles/cmTC_8f3f1.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_8f3f1
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef cosf
+  return ((int*)(&cosf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the exp exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_25f62 && [1/2] Building C object CMakeFiles/cmTC_25f62.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_25f62
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef exp
+  return ((int*)(&exp))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the expf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_3198e && [1/2] Building C object CMakeFiles/cmTC_3198e.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_3198e
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef expf
+  return ((int*)(&expf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the fabs exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_8c976 && [1/2] Building C object CMakeFiles/cmTC_8c976.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_8c976
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fabs
+  return ((int*)(&fabs))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the fabsf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_339eb && [1/2] Building C object CMakeFiles/cmTC_339eb.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_339eb
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fabsf
+  return ((int*)(&fabsf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the floor exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_15324 && [1/2] Building C object CMakeFiles/cmTC_15324.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_15324
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef floor
+  return ((int*)(&floor))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the floorf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_de3a5 && [1/2] Building C object CMakeFiles/cmTC_de3a5.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_de3a5
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef floorf
+  return ((int*)(&floorf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the fmod exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_c4271 && [1/2] Building C object CMakeFiles/cmTC_c4271.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_c4271
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fmod
+  return ((int*)(&fmod))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the fmodf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_2c4e1 && [1/2] Building C object CMakeFiles/cmTC_2c4e1.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_2c4e1
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fmodf
+  return ((int*)(&fmodf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the log exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_4eea1 && [1/2] Building C object CMakeFiles/cmTC_4eea1.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_4eea1
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef log
+  return ((int*)(&log))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the logf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_a6d26 && [1/2] Building C object CMakeFiles/cmTC_a6d26.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_a6d26
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef logf
+  return ((int*)(&logf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the log10 exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_288e5 && [1/2] Building C object CMakeFiles/cmTC_288e5.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_288e5
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef log10
+  return ((int*)(&log10))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the log10f exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_735ad && [1/2] Building C object CMakeFiles/cmTC_735ad.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_735ad
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef log10f
+  return ((int*)(&log10f))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the lround exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_3c0c3 && [1/2] Building C object CMakeFiles/cmTC_3c0c3.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_3c0c3
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef lround
+  return ((int*)(&lround))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the lroundf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_67cb7 && [1/2] Building C object CMakeFiles/cmTC_67cb7.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_67cb7
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef lroundf
+  return ((int*)(&lroundf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the pow exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_0f0e9 && [1/2] Building C object CMakeFiles/cmTC_0f0e9.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_0f0e9
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef pow
+  return ((int*)(&pow))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the powf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_175a6 && [1/2] Building C object CMakeFiles/cmTC_175a6.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_175a6
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef powf
+  return ((int*)(&powf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the round exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_cf0dd && [1/2] Building C object CMakeFiles/cmTC_cf0dd.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_cf0dd
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef round
+  return ((int*)(&round))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the roundf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_45a1a && [1/2] Building C object CMakeFiles/cmTC_45a1a.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_45a1a
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef roundf
+  return ((int*)(&roundf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the scalbn exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_7d807 && [1/2] Building C object CMakeFiles/cmTC_7d807.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_7d807
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef scalbn
+  return ((int*)(&scalbn))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the scalbnf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_00f8d && [1/2] Building C object CMakeFiles/cmTC_00f8d.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_00f8d
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef scalbnf
+  return ((int*)(&scalbnf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sin exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_370e1 && [1/2] Building C object CMakeFiles/cmTC_370e1.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_370e1
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sin
+  return ((int*)(&sin))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sinf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_69b7a && [1/2] Building C object CMakeFiles/cmTC_69b7a.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_69b7a
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sinf
+  return ((int*)(&sinf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sqrt exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d0767 && [1/2] Building C object CMakeFiles/cmTC_d0767.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_d0767
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sqrt
+  return ((int*)(&sqrt))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the sqrtf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d6d2c && [1/2] Building C object CMakeFiles/cmTC_d6d2c.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_d6d2c
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef sqrtf
+  return ((int*)(&sqrtf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the tan exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_d5c77 && [1/2] Building C object CMakeFiles/cmTC_d5c77.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_d5c77
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef tan
+  return ((int*)(&tan))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the tanf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_01b26 && [1/2] Building C object CMakeFiles/cmTC_01b26.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_01b26
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef tanf
+  return ((int*)(&tanf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the acos exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_16c18 && [1/2] Building C object CMakeFiles/cmTC_16c18.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_16c18
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef acos
+  return ((int*)(&acos))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the acosf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_f725e && [1/2] Building C object CMakeFiles/cmTC_f725e.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_f725e
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef acosf
+  return ((int*)(&acosf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the asin exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_f166a && [1/2] Building C object CMakeFiles/cmTC_f166a.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_f166a
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef asin
+  return ((int*)(&asin))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the asinf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_8a6fd && [1/2] Building C object CMakeFiles/cmTC_8a6fd.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_8a6fd
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef asinf
+  return ((int*)(&asinf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the trunc exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_83bee && [1/2] Building C object CMakeFiles/cmTC_83bee.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_83bee
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef trunc
+  return ((int*)(&trunc))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the truncf exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_cdcf6 && [1/2] Building C object CMakeFiles/cmTC_cdcf6.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_cdcf6
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <math.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef truncf
+  return ((int*)(&truncf))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the include file alloca.h exists passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_cde1f && [1/2] Building C object CMakeFiles/cmTC_cde1f.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_cde1f
+
+
+
+Determining if the alloca exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_753c2 && [1/2] Building C object CMakeFiles/cmTC_753c2.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_753c2
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <alloca.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef alloca
+  return ((int*)(&alloca))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the alloca exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_75c55 && [1/2] Building C object CMakeFiles/cmTC_75c55.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_75c55
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <stdlib.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef alloca
+  return ((int*)(&alloca))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Performing C SOURCE FILE Test HAVE_SA_SIGACTION succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_093fb && [1/2] Building C object CMakeFiles/cmTC_093fb.dir/src.c.o
+[2/2] Linking C executable cmTC_093fb
+
+
+Source file was:
+
+#include <signal.h>
+
+int main()
+{
+  (void)sizeof(((struct sigaction *)0)->sa_sigaction);
+  return 0;
+}
+
+Determining if the dlopen exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_93703 && [1/2] Building C object CMakeFiles/cmTC_93703.dir/CheckSymbolExists.c.o
+[2/2] Linking C executable cmTC_93703
+
+
+File C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <dlfcn.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef dlopen
+  return ((int*)(&dlopen))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Performing C SOURCE FILE Test HAVE_O_CLOEXEC succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_8d631 && [1/2] Building C object CMakeFiles/cmTC_8d631.dir/src.c.o
+[2/2] Linking C executable cmTC_8d631
+
+
+Source file was:
+
+    #include <fcntl.h>
+    int flag = O_CLOEXEC;
+    int main(int argc, char **argv) { return 0; }
+Performing C SOURCE FILE Test VULKAN_PASSED_ANDROID_CHECKS succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_250d3 && [1/2] Building C object CMakeFiles/cmTC_250d3.dir/src.c.o
+[2/2] Linking C executable cmTC_250d3
+
+
+Source file was:
+
+      #if defined(__ARM_ARCH) && __ARM_ARCH < 7
+      #error Vulkan doesn't work on this configuration
+      #endif
+      int main(int argc, char **argv) { return 0; }
+      
+Performing C SOURCE FILE Test HAVE_PTHREADS succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_2bac8 && [1/2] Building C object CMakeFiles/cmTC_2bac8.dir/src.c.o
+[2/2] Linking C executable cmTC_2bac8
+
+
+Source file was:
+
+      #include <pthread.h>
+      int main(int argc, char** argv) {
+        pthread_attr_t type;
+        pthread_attr_init(&type);
+        return 0;
+      }
+Performing C SOURCE FILE Test HAVE_RECURSIVE_MUTEXES succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_4ab87 && [1/2] Building C object CMakeFiles/cmTC_4ab87.dir/src.c.o
+[2/2] Linking C executable cmTC_4ab87
+
+
+Source file was:
+
+        #include <pthread.h>
+        int main(int argc, char **argv) {
+          pthread_mutexattr_t attr;
+          pthread_mutexattr_settype(&attr, PTHREAD_MUTEX_RECURSIVE);
+          return 0;
+        }
+Performing C SOURCE FILE Test HAVE_PTHREADS_SEM succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_003dd && [1/2] Building C object CMakeFiles/cmTC_003dd.dir/src.c.o
+[2/2] Linking C executable cmTC_003dd
+
+
+Source file was:
+#include <pthread.h>
+                                 #include <semaphore.h>
+                                 int main(int argc, char **argv) { return 0; }
+Performing C SOURCE FILE Test HAVE_SEM_TIMEDWAIT succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1b66f && [1/2] Building C object CMakeFiles/cmTC_1b66f.dir/src.c.o
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/src.c:5:33: warning: null passed to a callee that requires a non-null argument [-Wnonnull]
+    5 |                   sem_timedwait(NULL, NULL);
+      |                                 ^~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/__stddef_null.h:26:14: note: expanded from macro 'NULL'
+   26 | #define NULL ((void*)0)
+      |              ^~~~~~~~~~
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp/src.c:5:39: warning: null passed to a callee that requires a non-null argument [-Wnonnull]
+    5 |                   sem_timedwait(NULL, NULL);
+      |                                       ^~~~
+C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/lib/clang/21/include/__stddef_null.h:26:14: note: expanded from macro 'NULL'
+   26 | #define NULL ((void*)0)
+      |              ^~~~~~~~~~
+2 warnings generated.
+[2/2] Linking C executable cmTC_1b66f
+
+
+Source file was:
+
+              #include <pthread.h>
+              #include <semaphore.h>
+              int main(int argc, char **argv) {
+                  sem_timedwait(NULL, NULL);
+                  return 0;
+              }
+Determining if files pthread.h exist passed with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_1ddfc && [1/2] Building C object CMakeFiles/cmTC_1ddfc.dir/HAVE_PTHREAD_H.c.o
+[2/2] Linking C executable cmTC_1ddfc
+
+
+
+Performing C SOURCE FILE Test HAVE_PTHREAD_SETNAME_NP succeeded with the following output:
+Change Dir: C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:\Users\ALEXIS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe cmTC_ac03d && [1/2] Building C object CMakeFiles/cmTC_ac03d.dir/src.c.o
+[2/2] Linking C executable cmTC_ac03d
+
+
+Source file was:
+
+            #include <pthread.h>
+            int main(int argc, char **argv) {
+              #ifdef __APPLE__
+              pthread_setname_np("");
+              #else
+              pthread_setname_np(pthread_self(),"");
+              #endif
+              return 0;
+            }

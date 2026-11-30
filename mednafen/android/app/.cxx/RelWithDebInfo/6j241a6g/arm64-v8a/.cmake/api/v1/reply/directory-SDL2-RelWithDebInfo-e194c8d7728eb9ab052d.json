@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "SDL2",
+		"source" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/SDL-release-2.32.10/SDL-release-2.32.10"
+	}
+}

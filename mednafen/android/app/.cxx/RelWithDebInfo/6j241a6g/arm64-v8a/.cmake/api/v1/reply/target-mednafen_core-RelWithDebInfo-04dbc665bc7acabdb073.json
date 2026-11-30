@@ -1,0 +1,1396 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "src/libmednafen_core.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_compile_options",
+			"target_compile_definitions",
+			"target_include_directories",
+			"target_compile_features"
+		],
+		"files" : 
+		[
+			"src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 111,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 129,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 117,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 125,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 116,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-fsigned-char"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-fwrapv"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-idirafter"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src"
+				},
+				{
+					"fragment" : "-std=gnu++14"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "HAVE_MKDIR=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "HAVE_POSIX_SOCKETS=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "LSB_FIRST=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MDFN_PSS_STYLE=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MEDNAFEN_ANDROID_MINIMAL_CDDA=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MEDNAFEN_VERSION=\"1.32.1\""
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MEDNAFEN_VERSION_NUMERIC=0x00103201"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MKDIR_TAKES_ONE_ARG=0"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "PACKAGE=\"mednafen\""
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_CHAR=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_INT=4"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_LONG=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_LONG_LONG=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_OFF_T=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_PTRDIFF_T=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_SHORT=2"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_SIZE_T=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_VOID_P=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "WANT_PSX_EMU=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "ZSTD_HAVE_WEAK_SYMBOLS=0"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "ZSTD_NO_TRACE=1"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/include"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/src/generated/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					5
+				],
+				"standard" : "14"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				115
+			],
+			"sysroot" : 
+			{
+				"path" : "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+			}
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -fPIC"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-fsigned-char"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-fwrapv"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "-idirafter"
+				},
+				{
+					"backtrace" : 2,
+					"fragment" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "HAVE_MKDIR=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "HAVE_POSIX_SOCKETS=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "LSB_FIRST=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MDFN_PSS_STYLE=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MEDNAFEN_ANDROID_MINIMAL_CDDA=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MEDNAFEN_VERSION=\"1.32.1\""
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MEDNAFEN_VERSION_NUMERIC=0x00103201"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "MKDIR_TAKES_ONE_ARG=0"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "PACKAGE=\"mednafen\""
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_CHAR=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_INT=4"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_LONG=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_LONG_LONG=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_OFF_T=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_PTRDIFF_T=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_SHORT=2"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_SIZE_T=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "SIZEOF_VOID_P=8"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "WANT_PSX_EMU=1"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "ZSTD_HAVE_WEAK_SYMBOLS=0"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "ZSTD_NO_TRACE=1"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/include"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/RelWithDebInfo/6j241a6g/arm64-v8a/src/generated/include"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				97,
+				98,
+				99,
+				100,
+				114,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128
+			],
+			"sysroot" : 
+			{
+				"path" : "C:/Users/ALEXIS/AppData/Local/Android/Sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+			}
+		}
+	],
+	"id" : "mednafen_core::@145eef247bfb46b6828c",
+	"name" : "mednafen_core",
+	"nameOnDisk" : "libmednafen_core.a",
+	"paths" : 
+	{
+		"build" : "src",
+		"source" : "src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/debug.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/error.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/mempatcher.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/settings.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/endian.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/mednafen.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/git.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/file.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/general.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/memory.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/netplay.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/state.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/state_rewind.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/movie.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/player.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/PSFLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/SSFLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/SNSFLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/SPCReader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/tests.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/qtrecord.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/IPSPatcher.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/VirtualFS.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/NativeVFS.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/Stream.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/MemoryStream.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/ExtMemStream.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/FileStream.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/MTStreamReader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdplay/cdplay.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/demo/demo.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/psx.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/cpu.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/gte.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/irq.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/timer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/dma.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/mdec.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/sio.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/cdc.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/spu.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/frontio.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/gamepad.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/dualanalog.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/dualshock.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/memcard.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/multitap.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/mouse.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/negcon.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/guncon.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/input/justifier.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/gpu.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/gpu_polygon.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/gpu_line.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/psx/gpu_sprite.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/time/Time_POSIX.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/mthreading/MThreading_POSIX.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/crc32.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/galois.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/l-ec.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/recover-raw.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/lec.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDUtility.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDInterface.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDInterface_MT.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDInterface_ST.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDAccess.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDAccess_Image.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDAccess_CCD.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDAFReader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/CDAFReader_PCM.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cdrom/scsicd.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/Blip_Buffer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/Stereo_Buffer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/Fir_Resampler.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/WAVRecord.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/okiadpcm.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/DSPUtility.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/SwiftResampler.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/OwlResampler.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/sound/CassowaryResampler.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/net/Net.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/net/Net_POSIX.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/string/escape.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/string/string.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/surface.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/convert.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/tblur.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/Deinterlacer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/Deinterlacer_Simple.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/Deinterlacer_Blend.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/resize.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/video.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/primitives.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/png.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/text.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/font-data.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/font-data-18x18.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/video/font-data-12x13.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/resampler/resample.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cputest/cputest.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cheat_formats/gb.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cheat_formats/psx.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/cheat_formats/snes.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/compress/ArchiveReader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/compress/ZIPReader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/compress/GZFileStream.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/compress/DecompressFilter.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/compress/ZstdDecompressFilter.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/compress/ZLInflateFilter.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/hash/md5.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/hash/sha1.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/hash/sha256.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/hash/crc.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/minilzo/minilzo.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/testsexp.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/quicklz/quicklz.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/trio/trio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/trio/trionan.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/trio/triostr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/common/entropy_common.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/common/error_private.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/common/fse_decompress.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/common/xxhash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/common/zstd_common.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/decompress/huf_decompress.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/decompress/zstd_ddict.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/decompress/zstd_decompress_block.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/src/zstd/decompress/zstd_decompress.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

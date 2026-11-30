@@ -1,0 +1,12 @@
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/SDL2/CMakeFiles/sdl_headers_copy.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/SDL2/CMakeFiles/SDL2main.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/SDL2/CMakeFiles/SDL2.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/SDL2/CMakeFiles/uninstall.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/SDL2/CMakeFiles/edit_cache.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/SDL2/CMakeFiles/rebuild_cache.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/src/CMakeFiles/mednafen_core.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/src/CMakeFiles/main.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/src/CMakeFiles/edit_cache.dir
+C:/Users/ALEXIS/Downloads/mednafen-1.32.1/mednafen/android/app/.cxx/Debug/72616n5w/arm64-v8a/src/CMakeFiles/rebuild_cache.dir

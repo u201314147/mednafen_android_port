@@ -1,0 +1,1 @@
+C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\intermediates\cxx\Debug\72616n5w\obj\arm64-v8a

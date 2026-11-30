@@ -1,0 +1,76 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.mednafen.psx"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="21"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <uses-feature
+11-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:3:5-79
+12        android:glEsVersion="0x00020000"
+12-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:3:19-51
+13        android:required="false" />
+13-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:3:52-76
+14    <uses-feature
+14-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:4:5-90
+15        android:name="android.hardware.touchscreen"
+15-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:4:19-62
+16        android:required="false" />
+16-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:4:63-87
+17
+18    <uses-permission android:name="android.permission.VIBRATE" />
+18-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:5:5-66
+18-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:5:22-63
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:6:5-67
+19-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:6:22-64
+20
+21    <application
+21-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:8:5-27:19
+22        android:allowBackup="false"
+22-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:9:9-36
+23        android:extractNativeLibs="true"
+23-->INJECTED
+24        android:label="Mednafen PSX"
+24-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:10:9-37
+25        android:theme="@android:style/Theme.Material.NoActionBar" >
+25-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:11:9-66
+26        <activity
+26-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:12:9-17:20
+27            android:name="org.libsdl.app.MednafenSDLActivity"
+27-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:13:13-62
+28            android:configChanges="layoutDirection|locale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation"
+28-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:14:13-156
+29            android:exported="false"
+29-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:15:13-37
+30            android:screenOrientation="landscape" >
+30-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:16:13-50
+31        </activity>
+32        <activity
+32-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:18:9-26:20
+33            android:name="org.libsdl.app.MainActivity"
+33-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:19:13-55
+34            android:exported="true"
+34-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:20:13-36
+35            android:screenOrientation="portrait" >
+35-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:21:13-49
+36            <intent-filter>
+36-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:22:13-25:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:23:17-69
+37-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:23:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:24:17-77
+39-->C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\AndroidManifest.xml:24:27-74
+40            </intent-filter>
+41        </activity>
+42    </application>
+43
+44</manifest>

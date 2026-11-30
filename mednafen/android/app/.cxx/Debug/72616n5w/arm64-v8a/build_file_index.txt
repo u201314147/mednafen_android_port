@@ -1,0 +1,3 @@
+C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\cpp\CMakeLists.txt
+C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\cpp\src\CMakeLists.txt
+C:\Users\ALEXIS\Downloads\mednafen-1.32.1\SDL-release-2.32.10\SDL-release-2.32.10\CMakeLists.txt

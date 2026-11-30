@@ -1,0 +1,9 @@
+org.libsdl.app-main-0 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\SDL-release-2.32.10\SDL-release-2.32.10\android-project\app\src\main\res
+org.libsdl.app-pngs-1 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\generated\res\pngs\release
+org.libsdl.app-updated_navigation_xml-2 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\generated\updated_navigation_xml\release
+org.libsdl.app-packageReleaseResources-3 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+org.libsdl.app-packageReleaseResources-4 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+org.libsdl.app-release-5 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\build\intermediates\merged_res\release\mergeReleaseResources
+org.libsdl.app-main-6 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\main\res
+org.libsdl.app-release-7 C:\Users\ALEXIS\Downloads\mednafen-1.32.1\mednafen\android\app\src\release\res
+gradleHome-0 C:\Users\ALEXIS\.gradle
