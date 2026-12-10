@@ -222,6 +222,49 @@ void drawInputMessage(Mednafen::MDFN_Surface& surface, int x, int y, int width,
                        Mednafen::MDFN_FONT_6x13_12x13, width - 8);
 }
 
+bool toggleVirtualTray(bool& trayOpen)
+{
+    Mednafen::MDFNGI* game = Mednafen::MDFNGameInfo;
+    if (!game || !game->RMD || game->RMD->Drives.empty() ||
+            game->RMD->DrivesDefaults.empty()) {
+        return false;
+    }
+
+    const Mednafen::RMD_Layout& layout = *game->RMD;
+    const Mednafen::RMD_Drive& drive = layout.Drives[0];
+    const Mednafen::RMD_DriveDefaults& defaults = layout.DrivesDefaults[0];
+    if (defaults.State >= drive.PossibleStates.size() ||
+            defaults.Media >= layout.Media.size() ||
+            !drive.PossibleStates[defaults.State].MediaPresent) {
+        return false;
+    }
+
+    size_t openState = drive.PossibleStates.size();
+    for (size_t i = 0; i < drive.PossibleStates.size(); ++i) {
+        const Mednafen::RMD_State& state = drive.PossibleStates[i];
+        if (state.MediaCanChange && !state.MediaPresent) {
+            openState = i;
+            break;
+        }
+    }
+    if (openState == drive.PossibleStates.size()) {
+        return false;
+    }
+
+    if (trayOpen) {
+        if (!Mednafen::MDFNI_SetMedia(0, defaults.State, defaults.Media,
+                                      defaults.Orientation)) {
+            return false;
+        }
+    } else if (!Mednafen::MDFNI_SetMedia(0, static_cast<uint32>(openState),
+                                         defaults.Media, defaults.Orientation)) {
+        return false;
+    }
+
+    trayOpen = !trayOpen;
+    return true;
+}
+
 void enqueueNetplayMessage(const char* message)
 {
     std::lock_guard<std::mutex> lock(pendingNetplayMessagesMutex);
@@ -258,7 +301,7 @@ void drawNetplayConsole(Mednafen::MDFN_Surface& surface, int x, int y, int width
     if (width <= 16 || height <= boxHeight)
         return;
 
-    const int top = y + height - boxHeight;
+    const int top = y;
     const uint32_t black = surface.MakeColor(0, 0, 0);
     for (int row = top; row < top + boxHeight; ++row)
         std::fill_n(surface.pixels + row * surface.pitchinpix + x, width, black);
@@ -421,12 +464,25 @@ int main(int argc, char** argv)
         return 1;
     }
 
-    SDL_Renderer* renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_SOFTWARE);
+    SDL_Renderer* renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
+    if (!renderer) {
+        const std::string acceleratedRendererError = SDL_GetError();
+        SDL_LogWarn(SDL_LOG_CATEGORY_RENDER,
+                    "Accelerated renderer unavailable (%s); trying software renderer.",
+                    acceleratedRendererError.c_str());
+        renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_SOFTWARE);
+    }
     if (!renderer) {
         showError(SDL_GetError());
         SDL_DestroyWindow(window);
         SDL_Quit();
         return 1;
+    }
+    SDL_RendererInfo rendererInfo = {};
+    if (SDL_GetRendererInfo(renderer, &rendererInfo) == 0) {
+        SDL_Log("Using %s renderer (%s).", rendererInfo.name,
+                (rendererInfo.flags & SDL_RENDERER_ACCELERATED)
+                        ? "hardware accelerated" : "software");
     }
 
     bool coreInitialized = false;
@@ -591,6 +647,7 @@ int main(int argc, char** argv)
         size_t mappingIndex = 0;
         bool netplayConsoleVisible = false;
         bool netplayConsoleInputActive = false;
+        bool virtualTrayOpen = false;
         size_t netplayConsoleScrollOffset = 0;
         std::string netplayCommand;
         std::deque<std::string> netplayConsoleLines;
@@ -649,6 +706,33 @@ int main(int argc, char** argv)
                     netplayConsoleInputActive = true;
                     netplayConsoleScrollOffset = 0;
                     SDL_StartTextInput();
+                } else if (!mappingActive && !netplayConsoleVisible &&
+                           event.type == SDL_KEYDOWN &&
+                           !event.key.repeat &&
+                           event.key.keysym.scancode == SDL_SCANCODE_F5) {
+                    const bool saved = Mednafen::MDFNI_SaveState(
+                            nullptr, nullptr, nullptr, nullptr, nullptr);
+                    inputMessage = saved ? "Estado guardado."
+                                         : "No se pudo guardar el estado.";
+                    inputMessageFrames = 180;
+                } else if (!mappingActive && !netplayConsoleVisible &&
+                           event.type == SDL_KEYDOWN &&
+                           !event.key.repeat &&
+                           event.key.keysym.scancode == SDL_SCANCODE_F7) {
+                    const bool loaded = Mednafen::MDFNI_LoadState(nullptr, nullptr);
+                    inputMessage = loaded ? "Estado cargado."
+                                          : "No se pudo cargar el estado.";
+                    inputMessageFrames = 180;
+                } else if (!mappingActive && !netplayConsoleVisible &&
+                           event.type == SDL_KEYDOWN &&
+                           !event.key.repeat &&
+                           event.key.keysym.scancode == SDL_SCANCODE_F8) {
+                    const bool toggled = toggleVirtualTray(virtualTrayOpen);
+                    inputMessage = toggled
+                            ? (virtualTrayOpen ? "Bandeja virtual abierta."
+                                               : "Bandeja virtual cerrada.")
+                            : "No se pudo cambiar la bandeja virtual.";
+                    inputMessageFrames = 180;
                 } else if (netplayConsoleVisible && event.type == SDL_KEYDOWN &&
                            event.key.keysym.sym == SDLK_ESCAPE) {
                     netplayConsoleVisible = false;
