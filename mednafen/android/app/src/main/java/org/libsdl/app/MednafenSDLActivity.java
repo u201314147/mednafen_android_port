@@ -11,6 +11,7 @@ public class MednafenSDLActivity extends SDLActivity {
     public static final String EXTRA_GAME_PATH = "org.mednafen.psx.GAME_PATH";
     public static final String EXTRA_MULTITAP = "org.mednafen.psx.MULTITAP";
     public static final String EXTRA_DISABLE_AUDIO = "org.mednafen.psx.DISABLE_AUDIO";
+    public static final String EXTRA_AUDIO_DELAY_MS = "org.mednafen.psx.AUDIO_DELAY_MS";
     public static final String EXTRA_NETPLAY_GAMEKEY = "org.mednafen.psx.NETPLAY_GAMEKEY";
     public static final String EXTRA_NETPLAY_HOST = "org.mednafen.psx.NETPLAY_HOST";
     public static final String EXTRA_NETPLAY_NICK = "org.mednafen.psx.NETPLAY_NICK";
@@ -160,14 +161,18 @@ public class MednafenSDLActivity extends SDLActivity {
         String externalConfigPath = getStringExtraOrEmpty(EXTRA_EXTERNAL_CONFIG_PATH);
         boolean connectOnline = getIntent().getBooleanExtra(EXTRA_NETPLAY_CONNECT, false);
         boolean disableAudio = getIntent().getBooleanExtra(EXTRA_DISABLE_AUDIO, false);
-        if (externalConfigPath.isEmpty() && !connectOnline && !disableAudio) {
+        int audioDelayMs = disableAudio
+                ? 0 : getIntent().getIntExtra(EXTRA_AUDIO_DELAY_MS, 0);
+        if (externalConfigPath.isEmpty() && !connectOnline && !disableAudio &&
+                audioDelayMs == 0) {
             return arguments;
         }
 
         String[] extendedArguments = new String[] {
                 arguments[0], arguments[1], arguments[2], arguments[3],
                 arguments[4], arguments[5], connectOnline ? "connect" : "",
-                externalConfigPath, disableAudio ? "no-audio" : ""
+                externalConfigPath, disableAudio ? "no-audio" : "",
+                Integer.toString(audioDelayMs)
         };
         return extendedArguments;
     }

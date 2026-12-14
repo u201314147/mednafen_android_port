@@ -35,6 +35,7 @@ public class MainActivity extends Activity {
     private static final String KEY_FOLDER_NAME = "folder_name";
     private static final String KEY_MULTITAP = "multitap";
     private static final String KEY_DISABLE_AUDIO = "disable_audio";
+    private static final String KEY_AUDIO_DELAY_MS = "audio_delay_ms";
     private static final String KEY_NETPLAY_GAMEKEY = "netplay_gamekey";
     private static final String KEY_NETPLAY_HOST = "netplay_host";
     private static final String KEY_NETPLAY_NICK = "netplay_nick";
@@ -55,6 +56,7 @@ public class MainActivity extends Activity {
     private TextView selectedExternalConfig;
     private CheckBox multitapOption;
     private CheckBox disableAudioOption;
+    private EditText audioDelayInput;
     private CheckBox externalConfigOption;
     private EditText netplayGameKey;
     private EditText netplayHost;
@@ -183,6 +185,11 @@ public class MainActivity extends Activity {
         disableAudioOption.setTextColor(Color.WHITE);
         layout.addView(disableAudioOption, matchWrap());
 
+        audioDelayInput = createTextInput(
+                "Retraso del audio frente al video en ms (0-10000)",
+                android.text.InputType.TYPE_CLASS_NUMBER);
+        layout.addView(audioDelayInput, matchWrap());
+
         Button startGame = new Button(this);
         startGame.setText("Iniciar juego");
         startGame.setOnClickListener(view -> startGame());
@@ -199,8 +206,11 @@ public class MainActivity extends Activity {
                 getPreferences(MODE_PRIVATE).edit().putBoolean(KEY_MULTITAP, checked).apply());
         disableAudioOption.setChecked(getPreferences(MODE_PRIVATE)
                 .getBoolean(KEY_DISABLE_AUDIO, false));
-        disableAudioOption.setOnCheckedChangeListener((button, checked) ->
-                getPreferences(MODE_PRIVATE).edit().putBoolean(KEY_DISABLE_AUDIO, checked).apply());
+        disableAudioOption.setOnCheckedChangeListener((button, checked) -> {
+            getPreferences(MODE_PRIVATE).edit().putBoolean(KEY_DISABLE_AUDIO, checked).apply();
+            audioDelayInput.setEnabled(!checked);
+        });
+        audioDelayInput.setEnabled(!disableAudioOption.isChecked());
         netplayOption.setChecked(getPreferences(MODE_PRIVATE).getBoolean(KEY_NETPLAY_CONNECT, true));
         netplayOption.setOnCheckedChangeListener((button, checked) ->
                 getPreferences(MODE_PRIVATE).edit().putBoolean(KEY_NETPLAY_CONNECT, checked).apply());
@@ -429,6 +439,22 @@ public class MainActivity extends Activity {
         String password = netplayPassword.getText().toString();
         boolean connectOnline = netplayOption.isChecked();
         boolean useExternalConfig = externalConfigOption.isChecked();
+        int audioDelayMs = 0;
+        if (!disableAudioOption.isChecked()) {
+            String audioDelayText = audioDelayInput.getText().toString().trim();
+            try {
+                audioDelayMs = audioDelayText.isEmpty() ? 0 : Integer.parseInt(audioDelayText);
+            } catch (NumberFormatException exception) {
+                Toast.makeText(this, "El retraso del audio debe ser un número entre 0 y 10000 ms.",
+                        Toast.LENGTH_LONG).show();
+                return;
+            }
+            if (audioDelayMs < 0 || audioDelayMs > 10000) {
+                Toast.makeText(this, "El retraso del audio debe estar entre 0 y 10000 ms.",
+                        Toast.LENGTH_LONG).show();
+                return;
+            }
+        }
         File externalConfig = getExternalConfigFile();
         if (useExternalConfig && (!externalConfig.isFile() || externalConfig.length() == 0)) {
             Toast.makeText(this, "Selecciona un archivo CFG externo válido.", Toast.LENGTH_LONG).show();
@@ -443,6 +469,7 @@ public class MainActivity extends Activity {
                 .putString(KEY_NETPLAY_HOST, host)
                 .putString(KEY_NETPLAY_NICK, nick)
                 .putString(KEY_NETPLAY_PASSWORD, password)
+                .putString(KEY_AUDIO_DELAY_MS, audioDelayInput.getText().toString().trim())
                 .apply();
 
         File importedGame = new File(getFilesDir(), "games/current");
@@ -468,6 +495,7 @@ public class MainActivity extends Activity {
             intent.putExtra(MednafenSDLActivity.EXTRA_GAME_PATH, localCue.getAbsolutePath());
             intent.putExtra(MednafenSDLActivity.EXTRA_MULTITAP, multitapOption.isChecked());
             intent.putExtra(MednafenSDLActivity.EXTRA_DISABLE_AUDIO, disableAudioOption.isChecked());
+            intent.putExtra(MednafenSDLActivity.EXTRA_AUDIO_DELAY_MS, audioDelayMs);
             intent.putExtra(MednafenSDLActivity.EXTRA_NETPLAY_GAMEKEY, gameKey);
             intent.putExtra(MednafenSDLActivity.EXTRA_NETPLAY_HOST, host);
             intent.putExtra(MednafenSDLActivity.EXTRA_NETPLAY_NICK, nick);
@@ -593,6 +621,7 @@ public class MainActivity extends Activity {
         netplayHost.setText(preferences.getString(KEY_NETPLAY_HOST, DEFAULT_NETPLAY_HOST));
         netplayNick.setText(preferences.getString(KEY_NETPLAY_NICK, DEFAULT_NETPLAY_NICK));
         netplayPassword.setText(preferences.getString(KEY_NETPLAY_PASSWORD, ""));
+        audioDelayInput.setText(preferences.getString(KEY_AUDIO_DELAY_MS, "0"));
     }
 
     private void migrateDefaults() {

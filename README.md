@@ -14,7 +14,7 @@ The launch screen includes fields for `netplay.gamekey`, `netplay.host`, `netpla
 
 During gameplay, press `T` on a connected keyboard or tap **Abrir teclado** in the SDL activity to open the netplay command console and Android text keyboard. Press Enter to submit a command and Escape to close the console. Use `/help` to list commands. To use chat, connect to a netplay server with `/server [host] [port]`.
 
-Tap **Configurar mando** in the SDL activity to start controller mapping; it triggers the same action as `Alt+Shift+1`. Follow the on-screen prompts and press each controller button or move each stick in order. The mapping is stored in `mednafen.cfg` when it is completed and saved again when you tap **Salir**. Existing mappings from the older `psx-input.cfg` file are migrated when no mapping is present in `mednafen.cfg`.
+Tap **Configurar mando** in the SDL activity to start controller mapping; it triggers the same action as `Alt+Shift+1`. Follow the on-screen prompts and press each controller button or move each stick in order. Press `F10` to cancel mapping. The mapping is stored in `mednafen.cfg` when it is completed and saved again when you tap **Salir**. Existing mappings from the older `psx-input.cfg` file are migrated when no mapping is present in `mednafen.cfg`.
 
 Hope u enjoy this version!, this is an early version of the emulator android version and can have more functionalities later!.
 
@@ -22,7 +22,6 @@ Adicional notes:
 
 I tested it on a Moto Edge 30 pro and runs fine in offline gameplay.
 When i use online, i turn on the disable sound option because it cause a lot of ping, when u disable it will works very well (with mobile data also)
-Another problem i got is when running any psx Game, the Game boots to memory card, u can skip this screen when someone else from pc version enters to the same online game with same host and gamekey, then u enter from mobile after the PC version and sync savestste to play online, u can also go offline with /quit command and play the psx game for testing or performance, anyways, this is intended for netplay of any psx Game for android not offline.
 I hope in future releases got this problem solved, and better performance for more devices.
 
 Have a nice day/night

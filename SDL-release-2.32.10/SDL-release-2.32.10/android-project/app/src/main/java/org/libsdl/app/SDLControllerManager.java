@@ -396,8 +396,6 @@ class SDLJoystickHandler_API19 extends SDLJoystickHandler_API16 {
             KeyEvent.KEYCODE_DPAD_RIGHT,
             KeyEvent.KEYCODE_BUTTON_SELECT,
             KeyEvent.KEYCODE_DPAD_CENTER,
-
-            // These don't map into any SDL controller buttons directly
             KeyEvent.KEYCODE_BUTTON_L2,
             KeyEvent.KEYCODE_BUTTON_R2,
             KeyEvent.KEYCODE_BUTTON_C,
@@ -454,7 +452,6 @@ class SDLJoystickHandler_API19 extends SDLJoystickHandler_API16 {
             (1 << 29),  // 10 -> ??
             (1 << 30),  // 11 -> ??
             (1 << 31),  // 12 -> ??
-            // We're out of room...
             0xFFFFFFFF,  // 13 -> ??
             0xFFFFFFFF,  // 14 -> ??
             0xFFFFFFFF,  // 15 -> ??
@@ -466,7 +463,9 @@ class SDLJoystickHandler_API19 extends SDLJoystickHandler_API16 {
                 button_mask |= masks[i];
             }
         }
-        return button_mask;
+
+        // Some wired controllers under-report their buttons through hasKeys().
+        return Integer.bitCount(button_mask) <= 2 ? -1 : button_mask;
     }
 }
 
@@ -626,10 +625,12 @@ class SDLGenericMotionListener_API12 implements View.OnGenericMotionListener {
         float x, y;
         int action;
 
-        switch ( event.getSource() ) {
-            case InputDevice.SOURCE_JOYSTICK:
-                return SDLControllerManager.handleJoystickMotionEvent(event);
+        if ((event.getSource() & InputDevice.SOURCE_CLASS_JOYSTICK) ==
+                InputDevice.SOURCE_CLASS_JOYSTICK) {
+            return SDLControllerManager.handleJoystickMotionEvent(event);
+        }
 
+        switch (event.getSource()) {
             case InputDevice.SOURCE_MOUSE:
                 action = event.getActionMasked();
                 switch (action) {
@@ -755,10 +756,12 @@ class SDLGenericMotionListener_API26 extends SDLGenericMotionListener_API24 {
         float x, y;
         int action;
 
-        switch ( event.getSource() ) {
-            case InputDevice.SOURCE_JOYSTICK:
-                return SDLControllerManager.handleJoystickMotionEvent(event);
+        if ((event.getSource() & InputDevice.SOURCE_CLASS_JOYSTICK) ==
+                InputDevice.SOURCE_CLASS_JOYSTICK) {
+            return SDLControllerManager.handleJoystickMotionEvent(event);
+        }
 
+        switch (event.getSource()) {
             case InputDevice.SOURCE_MOUSE:
             // DeX desktop mouse cursor is a separate non-standard input type.
             case InputDevice.SOURCE_MOUSE | InputDevice.SOURCE_TOUCHSCREEN:

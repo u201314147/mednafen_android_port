@@ -11,6 +11,7 @@
 #include <atomic>
 #include <cstdint>
 #include <cstring>
+#include <cstdlib>
 #include <deque>
 #include <exception>
 #include <fstream>
@@ -33,6 +34,7 @@ const Mednafen::MDFNSetting androidNetplaySettings[] = {
 };
 
 std::atomic<bool> running(false);
+std::atomic<bool> netplayActive(false);
 std::mutex pendingNetplayMessagesMutex;
 std::deque<std::string> pendingNetplayMessages;
 
@@ -41,7 +43,8 @@ enum class ControllerInputType : uint8_t {
     Axis,
     JoystickButton,
     JoystickAxis,
-    Hat
+    Hat,
+    Key
 };
 
 struct ControllerBinding {
@@ -51,6 +54,10 @@ struct ControllerBinding {
 };
 
 constexpr size_t controllerControlCount = 14;
+constexpr int mappingAxisActivationThreshold = 16000;
+constexpr int mappingTriggerActivationThreshold = 20000;
+constexpr int mappingAxisReleaseThreshold = 8000;
+
 constexpr const char* controllerControlNames[controllerControlCount] = {
         "up", "down", "left", "right", "select", "start", "cross",
         "circle", "square", "triangle", "l1", "r1", "l2", "r2"
@@ -94,7 +101,9 @@ bool validControllerBinding(int type, int index, int direction)
            (type == static_cast<int>(ControllerInputType::Hat) &&
             index >= 0 && index < 16 &&
             (direction == SDL_HAT_UP || direction == SDL_HAT_DOWN ||
-             direction == SDL_HAT_LEFT || direction == SDL_HAT_RIGHT));
+             direction == SDL_HAT_LEFT || direction == SDL_HAT_RIGHT)) ||
+           (type == static_cast<int>(ControllerInputType::Key) &&
+            index > SDL_SCANCODE_UNKNOWN && index < SDL_NUM_SCANCODES);
 }
 
 bool parseControllerBindings(std::istream& input,
@@ -190,7 +199,9 @@ void updateController(SDL_GameController* controller, uint8_t* input,
     for (size_t i = 0; i < controllerControlCount; ++i) {
         bool pressed = keyboardState && keyboardState[keyboardBindings[i]];
         const ControllerBinding& binding = bindings[i];
-        if (binding.type == ControllerInputType::Button && controller) {
+        if (binding.type == ControllerInputType::Key && keyboardState) {
+            pressed = pressed || keyboardState[binding.index];
+        } else if (binding.type == ControllerInputType::Button && controller) {
             pressed = pressed || SDL_GameControllerGetButton(
                     controller, static_cast<SDL_GameControllerButton>(binding.index));
         } else if (binding.type == ControllerInputType::Axis && controller) {
@@ -287,6 +298,21 @@ void eraseLastCodepoint(std::string& text)
     while (index > 0 && (static_cast<unsigned char>(text[index]) & 0xC0) == 0x80)
         --index;
     text.erase(index);
+}
+
+bool isGameControllerAxisMappedToJoystick(SDL_GameController* controller,
+                                          int joystickAxis)
+{
+    for (int axis = 0; axis < SDL_CONTROLLER_AXIS_MAX; ++axis) {
+        const SDL_GameControllerButtonBind binding =
+                SDL_GameControllerGetBindForAxis(
+                        controller, static_cast<SDL_GameControllerAxis>(axis));
+        if (binding.bindType == SDL_CONTROLLER_BINDTYPE_AXIS &&
+                binding.value.axis == joystickAxis) {
+            return true;
+        }
+    }
+    return false;
 }
 
 void drawNetplayConsole(Mednafen::MDFN_Surface& surface, int x, int y, int width,
@@ -406,8 +432,9 @@ void MDFND_NetplayText(const char* message, bool)
     enqueueNetplayMessage(message);
 }
 
-void MDFND_NetplaySetHints(bool, bool, uint32)
+void MDFND_NetplaySetHints(bool active, bool, uint32)
 {
+    netplayActive.store(active);
 }
 
 void MDFND_MediaSetNotification(uint32, uint32, uint32, uint32)
@@ -426,12 +453,23 @@ int main(int argc, char** argv)
         showError("La opción multitap recibida no es válida.");
         return 1;
     }
-    if (argc > 10 || (argc > 7 && argv[7][0] != '\0' &&
+    if (argc > 11 || (argc > 7 && argv[7][0] != '\0' &&
                       std::strcmp(argv[7], "connect") != 0) ||
             (argc > 9 && argv[9][0] != '\0' &&
              std::strcmp(argv[9], "no-audio") != 0)) {
         showError("Las opciones de inicio recibidas no son válidas.");
         return 1;
+    }
+    int audioDelayMs = 0;
+    if (argc > 10) {
+        char* end = nullptr;
+        const long parsedDelay = std::strtol(argv[10], &end, 10);
+        if (!argv[10][0] || end == argv[10] || *end != '\0' ||
+                parsedDelay < 0 || parsedDelay > 10000) {
+            showError("El retraso del audio recibido no es válido.");
+            return 1;
+        }
+        audioDelayMs = static_cast<int>(parsedDelay);
     }
     const bool enableMultitap = argc > 2 && std::strcmp(argv[2], "1") == 0;
     const std::string netplayHost = argc > 3 && argv[3] ? argv[3] : "";
@@ -442,6 +480,8 @@ int main(int argc, char** argv)
     const std::string externalConfigPath = argc > 8 && argv[8] ? argv[8] : "";
     const bool useExternalConfig = !externalConfigPath.empty();
     const bool disableAudio = argc > 9 && std::strcmp(argv[9], "no-audio") == 0;
+    if (disableAudio)
+        audioDelayMs = 0;
 
     Uint32 sdlInitFlags = SDL_INIT_VIDEO | SDL_INIT_GAMECONTROLLER;
     if (!disableAudio)
@@ -609,7 +649,10 @@ int main(int argc, char** argv)
         SDL_AudioSpec obtained = {};
         constexpr int32_t soundBufferFrames = 8192;
         const int soundChannels = Mednafen::MDFNGameInfo->soundchan;
+        size_t audioDelayFrames = 0;
         std::vector<int16_t> soundBuffer;
+        std::deque<int16_t> delayedSound;
+        std::vector<int16_t> delayedSoundBuffer;
         if (!disableAudio) {
             SDL_AudioSpec requested = {};
             requested.freq = 44100;
@@ -627,11 +670,15 @@ int main(int argc, char** argv)
                 showError("SDL audio channel count does not match the PSX core.");
                 goto cleanup;
             }
+            audioDelayFrames = static_cast<size_t>(obtained.freq) *
+                    static_cast<size_t>(audioDelayMs) / 1000;
             SDL_Log("Audio device opened: %d Hz, %u channel(s).",
                     obtained.freq, obtained.channels);
             SDL_PauseAudioDevice(audioDevice, 0);
             SDL_Log("Audio device unpaused.");
             soundBuffer.resize(soundBufferFrames * soundChannels);
+            if (audioDelayFrames > 0)
+                delayedSoundBuffer.resize(soundBufferFrames * soundChannels);
         } else {
             SDL_Log("Audio output disabled; skipping SDL audio device and buffer.");
         }
@@ -645,8 +692,11 @@ int main(int argc, char** argv)
         ControllerInputType mappingReleaseType = ControllerInputType::Button;
         int mappingReleaseIndex = 0;
         size_t mappingIndex = 0;
+        auto pendingControllerBindings = controllerBindings;
         bool netplayConsoleVisible = false;
         bool netplayConsoleInputActive = false;
+        bool netplayConsoleAutoOpened = false;
+        Uint64 netplayConsoleAutoCloseAt = 0;
         bool virtualTrayOpen = false;
         size_t netplayConsoleScrollOffset = 0;
         std::string netplayCommand;
@@ -670,12 +720,17 @@ int main(int argc, char** argv)
                                    event.type == SDL_CONTROLLERAXISMOTION &&
                                    event.caxis.which == instanceId &&
                                    event.caxis.axis == mappingReleaseIndex &&
-                                   event.caxis.value < 16000 && event.caxis.value > -16000) {
+                                   event.caxis.value < mappingAxisReleaseThreshold &&
+                                   event.caxis.value > -mappingAxisReleaseThreshold) {
                             mappingAwaitingRelease = false;
                         }
                     } else if (!mappingReleaseUsesController && joystick) {
                         const SDL_JoystickID instanceId = SDL_JoystickInstanceID(joystick);
-                        if (mappingReleaseType == ControllerInputType::JoystickButton &&
+                        if (mappingReleaseType == ControllerInputType::Key &&
+                                event.type == SDL_KEYUP &&
+                                event.key.keysym.scancode == mappingReleaseIndex) {
+                            mappingAwaitingRelease = false;
+                        } else if (mappingReleaseType == ControllerInputType::JoystickButton &&
                                 event.type == SDL_JOYBUTTONUP &&
                                 event.jbutton.which == instanceId &&
                                 event.jbutton.button == mappingReleaseIndex) {
@@ -684,7 +739,8 @@ int main(int argc, char** argv)
                                    event.type == SDL_JOYAXISMOTION &&
                                    event.jaxis.which == instanceId &&
                                    event.jaxis.axis == mappingReleaseIndex &&
-                                   event.jaxis.value < 16000 && event.jaxis.value > -16000) {
+                                   event.jaxis.value < mappingAxisReleaseThreshold &&
+                                   event.jaxis.value > -mappingAxisReleaseThreshold) {
                             mappingAwaitingRelease = false;
                         } else if (mappingReleaseType == ControllerInputType::Hat &&
                                    event.type == SDL_JOYHATMOTION &&
@@ -704,6 +760,8 @@ int main(int argc, char** argv)
                            event.key.keysym.scancode == SDL_SCANCODE_T) {
                     netplayConsoleVisible = true;
                     netplayConsoleInputActive = true;
+                    netplayConsoleAutoOpened = false;
+                    netplayConsoleAutoCloseAt = 0;
                     netplayConsoleScrollOffset = 0;
                     SDL_StartTextInput();
                 } else if (!mappingActive && !netplayConsoleVisible &&
@@ -737,6 +795,8 @@ int main(int argc, char** argv)
                            event.key.keysym.sym == SDLK_ESCAPE) {
                     netplayConsoleVisible = false;
                     netplayConsoleInputActive = false;
+                    netplayConsoleAutoOpened = false;
+                    netplayConsoleAutoCloseAt = 0;
                     netplayCommand.clear();
                     netplayConsoleScrollOffset = 0;
                     SDL_StopTextInput();
@@ -792,11 +852,12 @@ int main(int argc, char** argv)
                         mappingActive = true;
                         mappingAwaitingRelease = false;
                         mappingIndex = 0;
+                        pendingControllerBindings = controllerBindings;
                         inputMessageFrames = 0;
                         SDL_Log("Controller mapping started by Alt+Shift+1.");
                     }
                 } else if (mappingActive && event.type == SDL_KEYDOWN &&
-                           event.key.keysym.sym == SDLK_ESCAPE) {
+                           !event.key.repeat && event.key.keysym.sym == SDLK_F10) {
                     mappingActive = false;
                     inputMessage = "Configuracion cancelada.";
                     inputMessageFrames = 180;
@@ -816,10 +877,9 @@ int main(int argc, char** argv)
                         inputMessageFrames = 180;
                     }
                 } else if (mappingActive && !mappingAwaitingRelease && joystick &&
-                           !controller &&
                            event.type == SDL_JOYBUTTONDOWN &&
                            SDL_JoystickInstanceID(joystick) == event.jbutton.which) {
-                    controllerBindings[mappingIndex] = {
+                    pendingControllerBindings[mappingIndex] = {
                             ControllerInputType::JoystickButton, event.jbutton.button, 0
                     };
                     mappingAwaitingRelease = true;
@@ -828,11 +888,14 @@ int main(int argc, char** argv)
                     mappingReleaseIndex = event.jbutton.button;
                     ++mappingIndex;
                 } else if (mappingActive && !mappingAwaitingRelease && joystick &&
-                           !controller &&
                            event.type == SDL_JOYAXISMOTION &&
                            SDL_JoystickInstanceID(joystick) == event.jaxis.which &&
-                           (event.jaxis.value > 16000 || event.jaxis.value < -16000)) {
-                    controllerBindings[mappingIndex] = {
+                           (!controller ||
+                            !isGameControllerAxisMappedToJoystick(
+                                    controller, event.jaxis.axis)) &&
+                           (event.jaxis.value > mappingAxisActivationThreshold ||
+                            event.jaxis.value < -mappingAxisActivationThreshold)) {
+                    pendingControllerBindings[mappingIndex] = {
                             ControllerInputType::JoystickAxis, event.jaxis.axis,
                             event.jaxis.value > 0 ? 1 : -1
                     };
@@ -842,7 +905,6 @@ int main(int argc, char** argv)
                     mappingReleaseIndex = event.jaxis.axis;
                     ++mappingIndex;
                 } else if (mappingActive && !mappingAwaitingRelease && joystick &&
-                           !controller &&
                            event.type == SDL_JOYHATMOTION &&
                            SDL_JoystickInstanceID(joystick) == event.jhat.which) {
                     const Uint8 directions[] = {
@@ -850,7 +912,7 @@ int main(int argc, char** argv)
                     };
                     for (const Uint8 direction : directions) {
                         if (event.jhat.value & direction) {
-                            controllerBindings[mappingIndex] = {
+                            pendingControllerBindings[mappingIndex] = {
                                     ControllerInputType::Hat, event.jhat.hat, direction
                             };
                             mappingAwaitingRelease = true;
@@ -865,7 +927,7 @@ int main(int argc, char** argv)
                            event.type == SDL_CONTROLLERBUTTONDOWN &&
                            SDL_JoystickInstanceID(SDL_GameControllerGetJoystick(controller)) ==
                                    event.cbutton.which) {
-                    controllerBindings[mappingIndex] = {
+                    pendingControllerBindings[mappingIndex] = {
                             ControllerInputType::Button, event.cbutton.button, 0
                     };
                     mappingAwaitingRelease = true;
@@ -876,22 +938,41 @@ int main(int argc, char** argv)
                 } else if (mappingActive && !mappingAwaitingRelease && controller &&
                            event.type == SDL_CONTROLLERAXISMOTION &&
                            SDL_JoystickInstanceID(SDL_GameControllerGetJoystick(controller)) ==
-                                   event.caxis.which &&
-                           (event.caxis.value > 16000 || event.caxis.value < -16000)) {
-                    controllerBindings[mappingIndex] = {
-                            ControllerInputType::Axis, event.caxis.axis,
-                            event.caxis.value > 0 ? 1 : -1
+                                   event.caxis.which) {
+                    const bool triggerAxis =
+                            event.caxis.axis == SDL_CONTROLLER_AXIS_TRIGGERLEFT ||
+                            event.caxis.axis == SDL_CONTROLLER_AXIS_TRIGGERRIGHT;
+                    const int threshold = triggerAxis
+                            ? mappingTriggerActivationThreshold
+                            : mappingAxisActivationThreshold;
+                    if (event.caxis.value > threshold || event.caxis.value < -threshold) {
+                        pendingControllerBindings[mappingIndex] = {
+                                ControllerInputType::Axis, event.caxis.axis,
+                                event.caxis.value > 0 ? 1 : -1
+                        };
+                        mappingAwaitingRelease = true;
+                        mappingReleaseUsesController = true;
+                        mappingReleaseType = ControllerInputType::Axis;
+                        mappingReleaseIndex = event.caxis.axis;
+                        ++mappingIndex;
+                    }
+                } else if (mappingActive && !mappingAwaitingRelease &&
+                           event.type == SDL_KEYDOWN && !event.key.repeat &&
+                           event.key.keysym.scancode != SDL_SCANCODE_UNKNOWN) {
+                    pendingControllerBindings[mappingIndex] = {
+                            ControllerInputType::Key, event.key.keysym.scancode, 0
                     };
                     mappingAwaitingRelease = true;
-                    mappingReleaseUsesController = true;
-                    mappingReleaseType = ControllerInputType::Axis;
-                    mappingReleaseIndex = event.caxis.axis;
+                    mappingReleaseUsesController = false;
+                    mappingReleaseType = ControllerInputType::Key;
+                    mappingReleaseIndex = event.key.keysym.scancode;
                     ++mappingIndex;
                 }
 
                 if (mappingActive && mappingIndex >= controllerControlCount) {
                     mappingActive = false;
-                    if (saveControllerBindings(settingsPath, controllerBindings)) {
+                    if (saveControllerBindings(settingsPath, pendingControllerBindings)) {
+                        controllerBindings = pendingControllerBindings;
                         inputMessage = "Configuracion del mando guardada.";
                         inputMessageFrames = 180;
                         SDL_Log("Controller mapping saved.");
@@ -911,9 +992,22 @@ int main(int argc, char** argv)
                     appendConsoleLine(netplayConsoleLines,
                                       std::move(pendingNetplayMessages.front()));
                     pendingNetplayMessages.pop_front();
-                    if (!netplayConsoleInputActive)
+                    if (!netplayConsoleInputActive) {
+                        if (!netplayConsoleVisible)
+                            netplayConsoleAutoOpened = true;
                         netplayConsoleVisible = true;
+                        if (netplayConsoleAutoOpened)
+                            netplayConsoleAutoCloseAt = SDL_GetTicks64() + 5000;
+                    }
                 }
+            }
+
+            if (netplayConsoleAutoOpened && !netplayConsoleInputActive &&
+                    SDL_GetTicks64() >= netplayConsoleAutoCloseAt) {
+                netplayConsoleVisible = false;
+                netplayConsoleAutoOpened = false;
+                netplayConsoleAutoCloseAt = 0;
+                netplayConsoleScrollOffset = 0;
             }
 
             if (!running.load())
@@ -968,7 +1062,7 @@ int main(int argc, char** argv)
             }
             if (gamepad) {
                 inputData = Mednafen::MDFNI_SetInput(0, gamepadIndex);
-                if (mappingActive || netplayConsoleVisible)
+                if (mappingActive)
                     std::memset(inputData, 0, gamepad->IDII.InputByteSize);
                 else
                     updateController(controller, inputData, joystick, *gamepad,
@@ -990,11 +1084,32 @@ int main(int argc, char** argv)
                 }
                 const uint32_t maxQueuedBytes = static_cast<uint32_t>(
                         obtained.freq * soundChannels * sizeof(int16_t) / 10);
-                while (running.load() && SDL_GetQueuedAudioSize(audioDevice) > maxQueuedBytes)
-                    SDL_Delay(1);
+                if (!netplayActive.load()) {
+                    while (running.load() &&
+                            SDL_GetQueuedAudioSize(audioDevice) > maxQueuedBytes)
+                        SDL_Delay(1);
+                }
+                const size_t audioSamples = static_cast<size_t>(spec.SoundBufSize) *
+                        static_cast<size_t>(soundChannels);
+                const int16_t* outputBuffer = soundBuffer.data();
+                if (audioDelayFrames > 0) {
+                    delayedSound.insert(delayedSound.end(), soundBuffer.begin(),
+                                        soundBuffer.begin() + audioSamples);
+                    std::fill_n(delayedSoundBuffer.begin(), audioSamples, 0);
+                    const size_t retainedSamples = audioDelayFrames *
+                            static_cast<size_t>(soundChannels);
+                    const size_t availableSamples = delayedSound.size() > retainedSamples
+                            ? delayedSound.size() - retainedSamples : 0;
+                    const size_t samplesToOutput = std::min(audioSamples, availableSamples);
+                    for (size_t sample = 0; sample < samplesToOutput; ++sample) {
+                        delayedSoundBuffer[sample] = delayedSound.front();
+                        delayedSound.pop_front();
+                    }
+                    outputBuffer = delayedSoundBuffer.data();
+                }
                 const uint32_t audioBytes = static_cast<uint32_t>(
-                        spec.SoundBufSize * soundChannels * sizeof(int16_t));
-                if (SDL_QueueAudio(audioDevice, soundBuffer.data(), audioBytes) < 0) {
+                        audioSamples * sizeof(int16_t));
+                if (SDL_QueueAudio(audioDevice, outputBuffer, audioBytes) < 0) {
                     showError(SDL_GetError());
                     break;
                 }
@@ -1030,7 +1145,7 @@ int main(int argc, char** argv)
                             ? "Suelta el mando y pulsa: "
                             : "Pulsa en el mando: ";
                     message += controllerControlLabels[mappingIndex];
-                    message += " (ESC cancela)";
+                    message += " (F10 cancela)";
                 } else if (inputMessageFrames) {
                     message = inputMessage;
                     --inputMessageFrames;
